@@ -1,9 +1,9 @@
 {
-	"cursorVersion": "3.32.10",
+	"cursorVersion": "3.33.38",
 	"vscodeVersion": "1.147.0",
-	"commit": "0d3b96e46ce65af82ed74bc6f14883b33e1a0590",
-	"keyCount": 13810,
-	"messageCount": 14611,
+	"commit": "a8bfc87b85413db79ee7568771c0de26b85f5150",
+	"keyCount": 13864,
+	"messageCount": 14684,
 	"duplicateCount": 11,
 	"duplicates": [
 		{
@@ -62,7 +62,7 @@
 			"english": "Feature flag \"{0}\" overridden to disabled"
 		}
 	],
-	"moduleCount": 1370,
+	"moduleCount": 1374,
 	"order": [
 		"vs/base/browser/ui/actionbar/actionViewItems",
 		"vs/base/browser/ui/button/button",
@@ -269,6 +269,8 @@
 		"vs/glass/browser/components/agent-panel/components/top-bar-right-actions.react",
 		"vs/glass/browser/components/agent-panel/components/unread-jump-pill.react",
 		"vs/glass/browser/components/agent-panel/deploy-prototype-nudge/deploy-prototype-nudge-tray.react",
+		"vs/glass/browser/components/agent-panel/projects-credit-nudge/projects-credit-composer-nudge-policy",
+		"vs/glass/browser/components/agent-panel/projects-credit-nudge/projects-credit-composer-nudge-tray.react",
 		"vs/glass/browser/components/agent-panel/subagent-tray/canonical-agent-row-presentation",
 		"vs/glass/browser/components/agent-panel/subagent-tray/subagent-tray-rows.react",
 		"vs/glass/browser/components/agent-panel/subagent-tray/subagent-tray.controller.react",
@@ -321,13 +323,13 @@
 		"vs/glass/browser/components/editor-panel/project-document/project-tracked-tasks-board.react",
 		"vs/glass/browser/components/editor-panel/project-document/use-project-notes-view-mode.react",
 		"vs/glass/browser/components/editor-panel/project-document/use-project-task-reveal.react",
-		"vs/glass/browser/components/editor-panel/project-document/use-tracked-task-agent-names.react",
 		"vs/glass/browser/components/editor-panel/project-item-add-to-chat.react",
 		"vs/glass/browser/components/editor-panel/project-library-tab.react",
 		"vs/glass/browser/components/editor-panel/project-notes-absent-state.react",
 		"vs/glass/browser/components/editor-panel/project-tab-header.react",
 		"vs/glass/browser/components/editor-panel/terminal-tab/terminal-list.react",
 		"vs/glass/browser/components/editor-panel/terminal-tab/terminal-tab-content.react",
+		"vs/glass/browser/components/ftux-wizard/ftux-wizard-attribution-step.react",
 		"vs/glass/browser/components/ftux-wizard/ftux-wizard-connect-step.react",
 		"vs/glass/browser/components/ftux-wizard/ftux-wizard-first-action-step.react",
 		"vs/glass/browser/components/ftux-wizard/ftux-wizard-loading-step.react",
@@ -648,8 +650,10 @@
 		"vs/workbench/contrib/accessibilitySignals/browser/commands",
 		"vs/workbench/contrib/accessibilitySignals/browser/openDiffEditorAnnouncement",
 		"vs/workbench/contrib/agents/browser/agentsActions",
+		"vs/workbench/contrib/agents/browser/agentSessionSearch",
 		"vs/workbench/contrib/agents/browser/agentsQuickAccess",
 		"vs/workbench/contrib/agents/browser/components/AgentSidebarFooter",
+		"vs/workbench/contrib/agents/browser/components/agentSidebarGrokBuildUnboxingReplay",
 		"vs/workbench/contrib/agents/browser/components/AgentSidebarUpdateButton",
 		"vs/workbench/contrib/agents/common/agentsContextKeys",
 		"vs/workbench/contrib/aiConfig/browser/aiconfig.contribution",
@@ -3606,7 +3610,6 @@
 		},
 		"vs/glass/browser/components/agent-panel/components/conversation-pane-bar.react": {
 			"glass.agentPanel.chatTabsAriaLabel": "Chats",
-			"glass.agentPanel.newAgent": "New Agent",
 			"glass.agentPanel.openAgent": "Open Agent",
 			"glass.agentPanel.openSubagent": "Open Subagent",
 			"glass.agentPanel.searchAgents": "Search agents"
@@ -3738,6 +3741,14 @@
 			"glass.deployPrototypeNudge.dismiss": "Dismiss",
 			"glass.deployPrototypeNudge.deploy": "Deploy App"
 		},
+		"vs/glass/browser/components/agent-panel/projects-credit-nudge/projects-credit-composer-nudge-policy": {
+			"glass.projectsCreditComposerNudge.title": "You have {0} in Projects credits waiting",
+			"glass.projectsCreditComposerNudge.description": "Use your credits to run parallel cloud agents in a Project.",
+			"glass.projectsCreditComposerNudge.action": "Start a Project"
+		},
+		"vs/glass/browser/components/agent-panel/projects-credit-nudge/projects-credit-composer-nudge-tray.react": {
+			"glass.projectsCreditComposerNudge.dismiss": "Dismiss"
+		},
 		"vs/glass/browser/components/agent-panel/subagent-tray/canonical-agent-row-presentation": {
 			"glass.project.agents.newSubagent": "New subagent"
 		},
@@ -3765,8 +3776,8 @@
 		},
 		"vs/glass/browser/components/editor-panel/context-tab-content.react": {
 			"glass.project.library.emptyTitle": "No files yet",
-			"glass.project.context.emptyBody": "Notes and artifacts your agent generates will appear here",
-			"glass.project.context.emptyTitle": "No context yet"
+			"glass.project.context.emptyTitle": "No context yet",
+			"glass.project.context.emptyBody": "Notes and artifacts your agent generates will appear here"
 		},
 		"vs/glass/browser/components/editor-panel/editor-panel-split-panes.react": {
 			"glass.editorPanel.tabsAriaLabel": "Apps"
@@ -3903,12 +3914,12 @@
 			"glass.project.notes.ownerScope.mine": "My tasks"
 		},
 		"vs/glass/browser/components/editor-panel/project-document/project-notes-filter-empty-state.react": {
+			"glass.project.notes.myTasks.emptyTitle": "No tasks for you",
 			"glass.project.notes.myTasks.emptyBody": "Tasks you own show up here",
 			"glass.project.notes.myTasks.showAll": "Show All Tasks",
-			"glass.project.notes.myTasks.emptyTitle": "No tasks for you",
+			"glass.project.notes.filter.emptyTitle": "No matching tasks",
 			"glass.project.notes.filter.emptyBody": "Try removing a filter to see more tasks",
-			"glass.project.notes.filter.emptyClear": "Clear Filters",
-			"glass.project.notes.filter.emptyTitle": "No matching tasks"
+			"glass.project.notes.filter.emptyClear": "Clear Filters"
 		},
 		"vs/glass/browser/components/editor-panel/project-document/project-notes-filter-menu.react": {
 			"glass.project.notes.filter.search": "Search {0}",
@@ -3979,9 +3990,7 @@
 		},
 		"vs/glass/browser/components/editor-panel/project-document/project-task-owners": {
 			"glass.project.taskOwner.absentName": "{0} (not in this Project)",
-			"glass.project.taskOwner.ambiguousName": "{0} (name matches several people)",
-			"glass.project.taskOwner.startedByTeammate": "Started by a teammate",
-			"glass.project.taskOwner.startedBy": "Started by {0}"
+			"glass.project.taskOwner.ambiguousName": "{0} (name matches several people)"
 		},
 		"vs/glass/browser/components/editor-panel/project-document/project-task-pull-request-stack.react": {
 			"glass.project.task.pullRequestStackStates": "{0}: {1}",
@@ -4013,6 +4022,7 @@
 			"glass.project.document.status.canceled": "Canceled"
 		},
 		"vs/glass/browser/components/editor-panel/project-document/project-tracked-task-views": {
+			"glass.project.trackedTask.agent": "Agent",
 			"glass.project.taskOwner.unnamed": "Teammate"
 		},
 		"vs/glass/browser/components/editor-panel/project-document/project-tracked-tasks-board.react": {
@@ -4027,9 +4037,6 @@
 		"vs/glass/browser/components/editor-panel/project-document/use-project-task-reveal.react": {
 			"glass.project.taskLink.missing": "{0} is no longer in the notes"
 		},
-		"vs/glass/browser/components/editor-panel/project-document/use-tracked-task-agent-names.react": {
-			"glass.project.trackedTask.agent": "Agent"
-		},
 		"vs/glass/browser/components/editor-panel/project-item-add-to-chat.react": {
 			"glass.project.addToChat": "Add to Chat"
 		},
@@ -4040,8 +4047,8 @@
 			"glass.project.library.find": "Search files"
 		},
 		"vs/glass/browser/components/editor-panel/project-notes-absent-state.react": {
-			"glass.project.notes.emptyBody": "Give your project an assignment and track its progress here",
 			"glass.project.notes.emptyTitle": "Nothing to track yet",
+			"glass.project.notes.emptyBody": "Give your project an assignment and track its progress here",
 			"glass.project.notes.loading": "Loading notes"
 		},
 		"vs/glass/browser/components/editor-panel/project-tab-header.react": {
@@ -4065,6 +4072,21 @@
 			"glass.terminal.headerProcessFallback": "Terminal",
 			"glass.terminal.agentReadonlyBanner": "Agent is using this terminal. It's read-only."
 		},
+		"vs/glass/browser/components/ftux-wizard/ftux-wizard-attribution-step.react": {
+			"glass.ftuxWizard.attribution.title": "How did you first hear about {0}?",
+			"glass.ftuxWizard.attribution.option.x": "X (Twitter)",
+			"glass.ftuxWizard.attribution.option.instagramFacebook": "Instagram or Facebook",
+			"glass.ftuxWizard.attribution.option.youtube": "YouTube",
+			"glass.ftuxWizard.attribution.option.tiktok": "TikTok",
+			"glass.ftuxWizard.attribution.option.reddit": "Reddit",
+			"glass.ftuxWizard.attribution.option.linkedin": "LinkedIn",
+			"glass.ftuxWizard.attribution.option.searchEngine": "Search engine",
+			"glass.ftuxWizard.attribution.option.appStores": "App stores",
+			"glass.ftuxWizard.attribution.option.tvOutdoorAd": "TV or billboard",
+			"glass.ftuxWizard.attribution.option.podcast": "Podcast",
+			"glass.ftuxWizard.attribution.option.friendColleague": "Friend or colleague",
+			"glass.ftuxWizard.attribution.option.aiAssistant": "AI assistant"
+		},
 		"vs/glass/browser/components/ftux-wizard/ftux-wizard-connect-step.react": {
 			"glass.ftuxWizard.connect.title": "Connect your tools",
 			"glass.ftuxWizard.connect.continue": "Continue"
@@ -4080,12 +4102,10 @@
 		},
 		"vs/glass/browser/components/ftux-wizard/ftux-wizard-plugin-card.react": {
 			"glass.ftuxWizard.connect.signInInBrowser": "Sign in in browser",
-			"glass.ftuxWizard.connect.addPlugin": "Add {0}",
-			"glass.ftuxWizard.connect.add": "Add",
-			"glass.ftuxWizard.connect.adding": "Adding",
-			"glass.ftuxWizard.connect.connected": "Connected",
-			"glass.ftuxWizard.connect.retryPlugin": "Retry {0}",
-			"glass.ftuxWizard.connect.retry": "Retry"
+			"glass.ftuxWizard.connect.connectPlugin": "Connect {0}",
+			"glass.ftuxWizard.connect.connect": "Connect",
+			"glass.ftuxWizard.connect.connecting": "Connecting…",
+			"glass.ftuxWizard.connect.connected": "Connected"
 		},
 		"vs/glass/browser/components/ftux-wizard/ftux-wizard-purpose-step.react": {
 			"glass.ftuxWizard.purpose.title": "What brings you here today?",
@@ -4114,8 +4134,8 @@
 			"glass.ftuxWizard.connect.connectFailed": "Couldn't connect {0}."
 		},
 		"vs/glass/browser/components/glass-settings/projects-credit-balance-section.react": {
-			"glass.settings.projectsCredit.expires": "Expires {0}",
 			"glass.settings.projectsCredit.label": "Remaining Projects Credits",
+			"glass.settings.projectsCredit.expires": "Expires {0}",
 			"glass.settings.projectsCredit.value": "{0} of {1} Remaining"
 		},
 		"vs/glass/browser/components/glass-sidebar/components/agent-row-appearance.react": {
@@ -4566,8 +4586,6 @@
 			"glass.projects.sideChatsKept": "They stay with \"{0}\" on this computer."
 		},
 		"vs/glass/browser/utils/subscriptions-copy": {
-			"glass.agentPanel.subscriptionsPill.noun": "Listening",
-			"glass.agentPanel.subscriptionsPill.view": "View subscriptions ({0})",
 			"glass.agentPanel.triggersPill.noun": "Triggers",
 			"glass.agentPanel.triggersPill.view": "View triggers ({0})"
 		},
@@ -4996,12 +5014,15 @@
 			"extensions.blockInstallFromVsix.policy": "Block installing extensions from VSIX files. Marketplace installs are unaffected.",
 			"extensions.blockInstallFromVsixExceptions": "Extension IDs (`publisher.name`) that can still be installed from VSIX files while `#extensions.blockInstallFromVsix#` is enabled.",
 			"extensions.blockInstallFromVsixExceptions.policy": "Extension IDs (publisher.name), as a JSON array, that can still be installed from VSIX files while BlockExtensionInstallFromVsix is enabled.",
-			"installFromVsixBlocked": "Installing extensions out of the allowed marketplace is blocked for this team"
+			"vsixInstallBlockedByOrganization": "Your organization blocks installing extensions from VSIX files and folders.",
+			"vsixInstallBlockedByTeam": "Your team admin blocks installing extensions from VSIX files and folders.",
+			"vsixInstallBlockedByUser": "Your settings block installing extensions from VSIX files and folders."
 		},
 		"vs/platform/extensionManagement/node/extensionManagementService": {
 			"dependenciesMismatch": "Cannot install '{0}' extension because its dependencies or extension pack in the Marketplace differ from those in its package",
 			"signature verification not executed": "Signature verification was not executed.",
 			"package not signed": "Extension is not signed.",
+			"signature verification clock skew": "Signature verification failed ({0}) because your system clock appears to be behind. Sync your device's date and time and try again.",
 			"signature verification failed": "Signature verification failed with '{0}' error.",
 			"incompatible": "Unable to install extension '{0}' as it is not compatible with VS Code '{1}'.",
 			"notAllowed": "This extension cannot be installed because {0}",
@@ -8080,16 +8101,20 @@
 			"quickOpenPreviousRecentlyUsedAgent": "Quick Open Previous Recently Used Agent",
 			"quickOpenLeastRecentlyUsedAgent": "Quick Open Least Recently Used Agent"
 		},
+		"vs/workbench/contrib/agents/browser/agentSessionSearch": {
+			"agents.chatHistory.untitledChat": "Untitled chat"
+		},
 		"vs/workbench/contrib/agents/browser/agentsQuickAccess": {
-			"agents.chatHistory.section.chats": "Chats",
-			"agents.chatHistory.section.cloudAgents": "Cloud agents",
 			"agents.chatHistory.noResults": "No chats available",
 			"agents.chatHistory.noResults.filter": "Try a different search query",
-			"agents.chatHistory.noResults.empty": "Start a new agent to see it here",
 			"agents.chatHistory.noResults.aria": "No chats available",
+			"agents.chatHistory.section.chats": "Chats",
+			"agents.chatHistory.section.cloudAgents": "Cloud agents",
+			"agents.chatHistory.noResults.empty": "Start a new agent to see it here",
+			"agents.chatHistory.section.matchingMessages": "Matching messages",
 			"agents.chatHistory.composerAria": "Chat {0}",
 			"agents.chatHistory.backgroundAria": "Cloud agent {0}",
-			"agents.chatHistory.untitledChat": "Untitled chat",
+			"agents.quickOpen.separator": "agents",
 			"agents.chatHistory.placeholder": "Search chats and cloud agents",
 			"agents.chatHistory.help": "Search chat history",
 			"agents.mru.noResults": "No recent agents",
@@ -8101,6 +8126,9 @@
 		},
 		"vs/workbench/contrib/agents/browser/components/AgentSidebarFooter": {
 			"agentSidebarFooter.privateInference": "Private Inference"
+		},
+		"vs/workbench/contrib/agents/browser/components/agentSidebarGrokBuildUnboxingReplay": {
+			"agentSidebar.replayGrokBuildUnboxing": "Replay {0} unboxing"
 		},
 		"vs/workbench/contrib/agents/browser/components/AgentSidebarUpdateButton": {
 			"agentSidebarUpdateButton.tooltip": "Update will apply on quit — click to restart now",
@@ -10002,6 +10030,9 @@
 			"noUpdatesAvailable": "All extensions are up to date.",
 			"installFromVSIX": "Install from VSIX",
 			"installButton": "&&Install",
+			"vsixInstallBlockedByUserLabel": "Turned off in your settings",
+			"installFromVsixBlocked": "Install from VSIX... ({0})",
+			"installVsixBlocked": "Install Extension VSIX ({0})",
 			"installVSIX": "Install Extension VSIX",
 			"InstallVSIXs.successReload": "Completed installing extensions. Please reload Visual Studio Code to enable them.",
 			"InstallVSIXAction.successReload": "Completed installing extension. Please reload Visual Studio Code to enable it.",
@@ -10103,6 +10134,7 @@
 			"close": "Close",
 			"install prerelease": "Install Pre-Release",
 			"cancel": "Cancel",
+			"anysphere gallery verification failed": "Cannot install '{0}' extension because {1} cannot verify the signature of '{2}'",
 			"update operation": "Error while updating '{0}' extension.",
 			"install operation": "Error while installing '{0}' extension.",
 			"check logs linked": "Please check the {0} for more details.",
@@ -15753,8 +15785,10 @@
 			"agentsWindowSwitchToBuiltInReady": "Restart {0} to switch to the built-in Agents Window.",
 			"updateIsReady": "New {0} update available.",
 			"updateDidNotInstallRetrying": "{0} couldn't finish updating to version {1}. Downloading the update again.",
-			"updateDidNotInstall": "{0} couldn't finish installing the update to version {1}.",
+			"idleUpdateDidNotInstall": "{0} couldn't finish an automatic update to {1}. Try again or download it manually.",
+			"updateDidNotInstall": "{0} couldn't finish updating to {1}. Try again or download it manually.",
 			"tryAgain": "Try Again",
+			"downloadManually": "Download Manually",
 			"update service disabled": "Updates are disabled because you are running the user-scope installation of {0} as Administrator.",
 			"learn more": "Learn More",
 			"checkingForUpdates": "Checking for {0} updates...",
@@ -15762,6 +15796,7 @@
 			"updating": "Updating {0}...",
 			"update service": "Update Service",
 			"noUpdatesAvailable": "There are currently no updates available.",
+			"versionIsAvailableNotWritable": "Version {0} is available. Move the AppImage to a writable folder (such as ~/Applications) to enable automatic updates.",
 			"versionIsAvailable": "Version {0} is available.",
 			"download update": "Download Update",
 			"later": "Later",
@@ -16397,6 +16432,8 @@
 			"aboutCopyright": "Copyright © 2026 Anysphere. All rights reserved."
 		},
 		"vs/workbench/electron-sandbox/shellCommandMigration": {
+			"shellCommandMigration.repairPrompt": "The '{0}' shell command points at an app that is no longer there. Repair it?",
+			"shellCommandMigration.repair": "Repair",
 			"shellCommandMigration.prompt": "The '{0}' shell command now has a new name: '{1}'. Install it? '{0}' keeps working.",
 			"shellCommandMigration.install": "Install '{0}'"
 		},
@@ -17101,9 +17138,10 @@
 			"proceedAnyways": "Restart Anyway",
 			"exthostDiagnosticsSaved.msg": "Captured diagnostics for the {0} (PID {1}) while it was unresponsive.",
 			"revealInOS": "Reveal in File Explorer",
+			"extensionService.remoteConnectionLossExhausted": "The remote extension host could not start or stay connected after 3 attempts within the last 5 minutes.",
+			"restart": "Restart Remote Extension Host",
 			"extensionService.autoRestart": "The remote extension host terminated unexpectedly. Restarting...",
 			"extensionService.crash": "Remote Extension host terminated unexpectedly 3 times within the last 5 minutes.",
-			"restart": "Restart Remote Extension Host",
 			"activation": "Activation Events"
 		},
 		"vs/workbench/services/extensions/common/extensionHostManager": {
@@ -17216,7 +17254,35 @@
 			"join.extensionDevelopment": "Terminating extension debug session"
 		},
 		"vs/workbench/services/extensions/electron-sandbox/nativeExtensionService": {
-			"anysphereExtensionBlocked": "{0} didn't load {1} because its files don't match {0}'s signature. Reinstall it from the Extensions view.",
+			"anysphereExtensionBlockedNameListOverflow": "{0}, and {1} more",
+			"anysphereExtensionBlockedClockSkewRemote": "{0} didn't load {1} on the remote host because the system clock appears to be behind. Sync the date and time, then reload the window.",
+			"anysphereExtensionBlockedClockSkew": "{0} didn't load {1} because your system clock appears to be behind. Sync your device's date and time, then reload the window.",
+			"anysphereExtensionBlockedReloadWindow": "Reload Window",
+			"anysphereExtensionBlockedCustomGalleryPolicyRemote": "{0} didn't load {1} on the remote host because your organization's custom extension marketplace doesn't serve signed {0} extensions. Contact your IT administrator to allow signed {0} extensions.",
+			"anysphereExtensionBlockedCustomGalleryPolicy": "{0} didn't load {1} because your organization's custom extension marketplace doesn't serve signed {0} extensions. Contact your IT administrator to allow signed {0} extensions.",
+			"anysphereExtensionBlockedCustomGalleryRemote": "{0} didn't load {1} on the remote host because your custom extension marketplace doesn't serve signed {0} extensions. Clear {2} in Settings and restart {0}.",
+			"anysphereExtensionBlockedCustomGallery": "{0} didn't load {1} because your custom extension marketplace doesn't serve signed {0} extensions. Clear {2} in Settings and restart {0}.",
+			"anysphereExtensionBlockedViewLogs": "View Logs",
+			"anysphereExtensionBlockedOpenGallerySettings": "Open Gallery Settings",
+			"anysphereExtensionBlockedProxyAuthRemote": "{0} didn't load {1} on the remote host because proxy authentication (HTTP 407) blocked downloading a verified copy. Configure http.proxy or turn on remote.downloadExtensionsLocally in Settings, then retry.",
+			"anysphereExtensionBlockedProxyAuth": "{0} didn't load {1} because proxy authentication (HTTP 407) blocked downloading a verified copy. Configure http.proxy in Settings, then retry.",
+			"anysphereExtensionBlockedOpenProxySettings": "Open Proxy Settings",
+			"anysphereExtensionBlockedRetry": "Retry",
+			"anysphereExtensionBlockedTlsRemote": "{0} didn't load {1} on the remote host because TLS certificate verification failed while downloading a verified copy. Check http.systemCertificates, http.proxy, or remote.downloadExtensionsLocally in Settings, then retry.",
+			"anysphereExtensionBlockedTls": "{0} didn't load {1} because TLS certificate verification failed while downloading a verified copy. Check http.systemCertificates and http.proxy in Settings, then retry.",
+			"anysphereExtensionBlockedOfflineRemote": "{0} didn't load {1} on the remote host because downloading a verified copy timed out or the host appears offline. Check the connection, then retry or reload the window.",
+			"anysphereExtensionBlockedOffline": "{0} didn't load {1} because downloading a verified copy timed out or this device appears offline. Reconnect to the internet, then retry or reload the window.",
+			"anysphereExtensionBlockedPermissionsLockRemote": "{0} didn't load {1} on the remote host because file permissions or another process blocked replacing files in the remote extensions folder. Check folder permissions or close locking processes on the remote host, then retry.",
+			"anysphereExtensionBlockedPermissionsLock": "{0} didn't load {1} because file permissions or another process (such as antivirus software) blocked replacing files in the extensions folder. Check folder permissions or close locking processes, then retry.",
+			"anysphereExtensionBlockedOpenExtensionsFolder": "Open Extensions Folder",
+			"anysphereExtensionBlockedCorruptDownloadRemote": "{0} didn't load {1} on the remote host because the downloaded extension package was incomplete or corrupted. Check your network or proxy and retry.",
+			"anysphereExtensionBlockedCorruptDownload": "{0} didn't load {1} because the downloaded extension package was incomplete or corrupted. Check your network or proxy and retry.",
+			"anysphereExtensionBlockedScannerErrorRemote": "{0} didn't load {1} on the remote host because it couldn't read the installed extensions metadata. Check the logs and reload the window.",
+			"anysphereExtensionBlockedScannerError": "{0} didn't load {1} because it couldn't read the installed extensions metadata. Check the extensions folder for unreadable files and reload the window.",
+			"anysphereExtensionBlockedRemoteMultiple": "{0} didn't load {1} on the remote host because their files don't match {0}'s signature. Reinstall them on the remote host to restore verified copies.",
+			"anysphereExtensionBlockedRemote": "{0} didn't load {1} on the remote host because its files don't match {0}'s signature. Reinstall it on the remote host to restore a verified copy.",
+			"anysphereExtensionBlockedMultiple": "{0} didn't load {1} because their files don't match {0}'s signature. Reinstall them to restore verified copies.",
+			"anysphereExtensionBlocked": "{0} didn't load {1} because its files don't match {0}'s signature. Reinstall it to restore a verified copy.",
 			"extensionSignatureVerification.blocked": "The following extension(s) were blocked due to signature verification: {0}. Please reinstall them from a trusted source.",
 			"extensionSignatureVerification.hashMismatch": "extension files have been modified",
 			"extensionSignatureVerification.hashError": "failed to verify extension integrity",

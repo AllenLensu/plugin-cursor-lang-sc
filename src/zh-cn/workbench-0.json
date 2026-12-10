@@ -256,6 +256,9 @@
 		"agentSidebarUpdateButton.restartingToMoltenTooltip": "正在重启 {0} 以切换到测试版智能体窗口",
 		"agentSidebarUpdateButton.restartingToBuiltInTooltip": "正在重启 {0} 以切换到内置智能体窗口"
 	},
+	"vs/workbench/contrib/agents/browser/components/agentSidebarGrokBuildUnboxingReplay": {
+		"agentSidebar.replayGrokBuildUnboxing": "重播 {0} 开箱"
+	},
 	"vs/workbench/contrib/agents/common/agentsContextKeys": {
 		"agentsPaneFocused": "智能体侧边栏当前是否具有键盘焦点。",
 		"agentNavigationMode": "当前是否处于智能体导航模式（按住并松开以切换）。"

@@ -3,10 +3,10 @@
 自动复用已经做完。下面这些我没有编中文。同一组如果能用一条规则说完，直接给规则就行。
 
 已放进语言包的：
-- 官方同模块同键：10935
+- 官方同模块同键：10934
 - 同键且英文相同：84
-- 英文完全一致且官方只有一条中文：238
-- 手写覆盖：2543
+- 英文完全一致且官方只有一条中文：237
+- 手写覆盖：2599
 - 仍无译文：0 个核心键，另加 4 条内置扩展显示名
 
 词表（只用于自动复用，没有拿来猜缺口）：Agent / Agents → 智能体，Chat → 聊天。Cursor、MCP、Claude、Codex、Copilot、Composer，以及字面 Glass，保持英文。编辑器光标的「Cursor」我没有改成英文，仍用官方的「光标」，见后面那一问。
@@ -17,9 +17,7 @@
 
 这些键用了官方同模块译文，但 `{0}`、`$(icon)` 或 `(command:…)` 和现在的英文对不上。语言包里暂时留着官方句子。要保留，还是换一条？加速键里的 `&&` 不算这个问题。
 
-- `vs/editor/common/standaloneStrings :: chatEditing.navigation`
-  英文：Navigate between edits in the editor with navigate previous{0} and next{1} and accept{2}, reject{3} or view the diff{4} for the current change.
-  现用官方译文：在编辑器中的编辑之间导航，可导航上一个{0} 和下一个{1}、接受{2}、拒绝{3} 或查看当前更改的差异{4}。接受所有文件中的编辑{5}。
+没有。
 
 ## 同一个键有两段不同英文
 
@@ -237,6 +235,7 @@
 - 1 键：Cursor Origin
 - 1 键：HTTPS
 - 1 键：Id: {0} → ID: {0}
+- 1 键：LinkedIn
 - 1 键：Mimetypes
 - 1 键：null → Null
 - 1 键：Option
@@ -244,16 +243,20 @@
 - 1 键：OVR
 - 1 键：PID
 - 1 键：Quick Open
+- 1 键：Reddit
 - 1 键：Search loaded scripts by name
 - 1 键：Some extensions are disabled because they are configured not to be allowed.
 - 1 键：Some extensions are disabled because they are not allowed by your system administrator.
 - 1 键：SpaceX Airlock
 - 1 键：SSH
+- 1 键：TikTok
 - 1 键：Toggle Keyboard Shortcuts Troubleshooting
 - 1 键：Url → URL
 - 1 键：VSIX
 - 1 键：Windsurf
 - 1 键：WSL
+- 1 键：X (Twitter)
+- 1 键：YouTube
 
 ## 没有唯一官方译法
 

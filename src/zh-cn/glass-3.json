@@ -161,7 +161,8 @@
 	},
 	"vs/platform/extensionManagement/node/extensionManagementService": {
 		"dependenciesMismatch": "无法安装“{0}”扩展，因为其依赖项或扩展包在扩展市场中与包内的不一致",
-		"extractedManifestMismatch": "无法安装“{0}”，因为解压后的包是“{1}@{2}”。"
+		"extractedManifestMismatch": "无法安装“{0}”，因为解压后的包是“{1}@{2}”。",
+		"signature verification clock skew": "签名验证失败（{0}），因为系统时钟似乎慢了。请同步设备的日期和时间，然后重试。"
 	},
 	"vs/platform/extensionManagement/node/extensionManagementUtil": {
 		"duplicateEntry": "VSIX 无效: 它包含多个“{0}”条目。"
@@ -171,13 +172,42 @@
 	},
 	"vs/workbench/contrib/extensions/browser/extensionsActions": {
 		"dependency verification failed": "无法安装“{0}”扩展，因为 {1} 无法验证它所需的“{2}”的签名",
+		"anysphere gallery verification failed": "无法安装“{0}”扩展，因为 {1} 无法验证“{2}”的签名",
 		"install anyway dependency": "仍然安装(不验证“{0}”)"
 	},
 	"vs/workbench/contrib/update/browser/update": {
 		"versionIsAvailable": "版本 {0} 可用。"
 	},
 	"vs/workbench/services/extensions/electron-sandbox/nativeExtensionService": {
-		"anysphereExtensionBlocked": "{0} 未加载 {1}，因为其文件与 {0} 的签名不匹配。请从扩展视图重新安装。"
+		"anysphereExtensionBlocked": "{0} 未加载 {1}，因为其文件与 {0} 的签名不匹配。请重新安装以恢复已验证的副本。",
+		"anysphereExtensionBlockedMultiple": "{0} 未加载 {1}，因为它们的文件与 {0} 的签名不匹配。请重新安装以恢复已验证的副本。",
+		"anysphereExtensionBlockedRemote": "{0} 未在远程主机上加载 {1}，因为其文件与 {0} 的签名不匹配。请在远程主机上重新安装以恢复已验证的副本。",
+		"anysphereExtensionBlockedRemoteMultiple": "{0} 未在远程主机上加载 {1}，因为它们的文件与 {0} 的签名不匹配。请在远程主机上重新安装以恢复已验证的副本。",
+		"anysphereExtensionBlockedNameListOverflow": "{0}，以及另外 {1} 个",
+		"anysphereExtensionBlockedClockSkew": "{0} 未加载 {1}，因为系统时钟似乎慢了。请同步设备的日期和时间，然后重新加载窗口。",
+		"anysphereExtensionBlockedClockSkewRemote": "{0} 未在远程主机上加载 {1}，因为系统时钟似乎慢了。请同步日期和时间，然后重新加载窗口。",
+		"anysphereExtensionBlockedReloadWindow": "重新加载窗口",
+		"anysphereExtensionBlockedCustomGallery": "{0} 未加载 {1}，因为自定义扩展市场不提供已签名的 {0} 扩展。请在设置中清除 {2}，然后重启 {0}。",
+		"anysphereExtensionBlockedCustomGalleryRemote": "{0} 未在远程主机上加载 {1}，因为自定义扩展市场不提供已签名的 {0} 扩展。请在设置中清除 {2}，然后重启 {0}。",
+		"anysphereExtensionBlockedCustomGalleryPolicy": "{0} 未加载 {1}，因为组织的自定义扩展市场不提供已签名的 {0} 扩展。请联系 IT 管理员，以允许已签名的 {0} 扩展。",
+		"anysphereExtensionBlockedCustomGalleryPolicyRemote": "{0} 未在远程主机上加载 {1}，因为组织的自定义扩展市场不提供已签名的 {0} 扩展。请联系 IT 管理员，以允许已签名的 {0} 扩展。",
+		"anysphereExtensionBlockedOpenGallerySettings": "打开扩展市场设置",
+		"anysphereExtensionBlockedProxyAuth": "{0} 未加载 {1}，因为代理身份验证（HTTP 407）阻止了已验证副本的下载。请在设置中配置 http.proxy，然后重试。",
+		"anysphereExtensionBlockedProxyAuthRemote": "{0} 未在远程主机上加载 {1}，因为代理身份验证（HTTP 407）阻止了已验证副本的下载。请在设置中配置 http.proxy，或打开 remote.downloadExtensionsLocally，然后重试。",
+		"anysphereExtensionBlockedOpenProxySettings": "打开代理设置",
+		"anysphereExtensionBlockedRetry": "重试",
+		"anysphereExtensionBlockedTls": "{0} 未加载 {1}，因为下载已验证副本时 TLS 证书验证失败。请检查设置中的 http.systemCertificates 和 http.proxy，然后重试。",
+		"anysphereExtensionBlockedTlsRemote": "{0} 未在远程主机上加载 {1}，因为下载已验证副本时 TLS 证书验证失败。请检查设置中的 http.systemCertificates、http.proxy 或 remote.downloadExtensionsLocally，然后重试。",
+		"anysphereExtensionBlockedOffline": "{0} 未加载 {1}，因为下载已验证副本超时，或此设备似乎处于离线状态。请重新连接互联网，然后重试或重新加载窗口。",
+		"anysphereExtensionBlockedOfflineRemote": "{0} 未在远程主机上加载 {1}，因为下载已验证副本超时，或该主机似乎处于离线状态。请检查连接，然后重试或重新加载窗口。",
+		"anysphereExtensionBlockedPermissionsLock": "{0} 未加载 {1}，因为文件权限或其他进程（例如杀毒软件）阻止了替换扩展文件夹中的文件。请检查文件夹权限，或关闭正在锁定文件的进程，然后重试。",
+		"anysphereExtensionBlockedPermissionsLockRemote": "{0} 未在远程主机上加载 {1}，因为文件权限或其他进程阻止了替换远程扩展文件夹中的文件。请检查远程主机上的文件夹权限，或关闭正在锁定文件的进程，然后重试。",
+		"anysphereExtensionBlockedOpenExtensionsFolder": "打开扩展文件夹",
+		"anysphereExtensionBlockedCorruptDownload": "{0} 未加载 {1}，因为下载的扩展包不完整或已损坏。请检查网络或代理，然后重试。",
+		"anysphereExtensionBlockedCorruptDownloadRemote": "{0} 未在远程主机上加载 {1}，因为下载的扩展包不完整或已损坏。请检查网络或代理，然后重试。",
+		"anysphereExtensionBlockedScannerError": "{0} 未加载 {1}，因为它无法读取已安装扩展的元数据。请检查扩展文件夹中是否有无法读取的文件，然后重新加载窗口。",
+		"anysphereExtensionBlockedScannerErrorRemote": "{0} 未在远程主机上加载 {1}，因为它无法读取已安装扩展的元数据。请查看日志并重新加载窗口。",
+		"anysphereExtensionBlockedViewLogs": "查看日志"
 	},
 	"vs/glass/browser/contributions/glassRemoteControlStartBlockContribution": {
 		"glass.remoteControl.startBlock.cliTooOld": "远程控制无法在这台计算机上启动。它的 Cursor Agent CLI 太旧，无法保证密钥私密，而且目前还没有更新的版本。一旦有更新的版本，远程控制就会启动。",

@@ -161,7 +161,7 @@
 	},
 	"vs/workbench/contrib/update/browser/update": {
 		"updateDidNotInstallRetrying": "{0} 未能完成更新到版本 {1}。正在重新下载更新。",
-		"updateDidNotInstall": "{0} 未能完成版本 {1} 的更新安装。",
+		"updateDidNotInstall": "{0} 未能完成更新到 {1}。请重试或手动下载。",
 		"update service disabled": "由于你正在以管理员身份运行 {0} 的用户范围安装，更新已禁用。",
 		"update service": "更新服务",
 		"download update": "下载更新",
@@ -429,6 +429,8 @@
 	},
 	"vs/workbench/electron-sandbox/shellCommandMigration": {
 		"shellCommandMigration.prompt": "Shell 命令“{0}”已改名为“{1}”。是否安装? “{0}”仍可继续使用。",
-		"shellCommandMigration.install": "安装“{0}”"
+		"shellCommandMigration.install": "安装“{0}”",
+		"shellCommandMigration.repairPrompt": "Shell 命令“{0}”指向一个已不存在的应用程序。是否修复?",
+		"shellCommandMigration.repair": "修复"
 	}
 }

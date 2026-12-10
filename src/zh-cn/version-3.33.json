@@ -1,0 +1,58 @@
+{
+	"vs/glass/browser/components/agent-panel/projects-credit-nudge/projects-credit-composer-nudge-policy": {
+		"glass.projectsCreditComposerNudge.title": "你有 {0} 的项目额度待使用",
+		"glass.projectsCreditComposerNudge.description": "使用额度在项目中并行运行云端智能体。",
+		"glass.projectsCreditComposerNudge.action": "创建项目"
+	},
+	"vs/glass/browser/components/agent-panel/projects-credit-nudge/projects-credit-composer-nudge-tray.react": {
+		"glass.projectsCreditComposerNudge.dismiss": "关闭"
+	},
+	"vs/glass/browser/components/editor-panel/project-document/project-tracked-task-views": {
+		"glass.project.trackedTask.agent": "智能体"
+	},
+	"vs/glass/browser/components/ftux-wizard/ftux-wizard-attribution-step.react": {
+		"glass.ftuxWizard.attribution.title": "你最初是如何了解到 {0} 的？",
+		"glass.ftuxWizard.attribution.option.x": "X (Twitter)",
+		"glass.ftuxWizard.attribution.option.instagramFacebook": "Instagram 或 Facebook",
+		"glass.ftuxWizard.attribution.option.youtube": "YouTube",
+		"glass.ftuxWizard.attribution.option.tiktok": "TikTok",
+		"glass.ftuxWizard.attribution.option.reddit": "Reddit",
+		"glass.ftuxWizard.attribution.option.linkedin": "LinkedIn",
+		"glass.ftuxWizard.attribution.option.searchEngine": "搜索引擎",
+		"glass.ftuxWizard.attribution.option.appStores": "应用商店",
+		"glass.ftuxWizard.attribution.option.tvOutdoorAd": "电视或户外广告牌",
+		"glass.ftuxWizard.attribution.option.podcast": "播客",
+		"glass.ftuxWizard.attribution.option.friendColleague": "朋友或同事",
+		"glass.ftuxWizard.attribution.option.aiAssistant": "AI 助手"
+	},
+	"vs/glass/browser/components/ftux-wizard/ftux-wizard-plugin-card.react": {
+		"glass.ftuxWizard.connect.connectPlugin": "连接 {0}",
+		"glass.ftuxWizard.connect.connect": "连接",
+		"glass.ftuxWizard.connect.connecting": "正在连接…"
+	},
+	"vs/platform/extensionManagement/common/vsixInstallPolicy": {
+		"vsixInstallBlockedByOrganization": "你的组织禁止从 VSIX 文件和文件夹安装扩展。",
+		"vsixInstallBlockedByTeam": "你的团队管理员禁止从 VSIX 文件和文件夹安装扩展。",
+		"vsixInstallBlockedByUser": "你的设置禁止从 VSIX 文件和文件夹安装扩展。"
+	},
+	"vs/workbench/contrib/agents/browser/agentSessionSearch": {
+		"agents.chatHistory.untitledChat": "未命名聊天"
+	},
+	"vs/workbench/contrib/agents/browser/agentsQuickAccess": {
+		"agents.chatHistory.section.matchingMessages": "匹配的消息",
+		"agents.quickOpen.separator": "智能体"
+	},
+	"vs/workbench/contrib/extensions/browser/extensions.contribution": {
+		"vsixInstallBlockedByUserLabel": "已在你的设置中关闭",
+		"installFromVsixBlocked": "从 VSIX 安装...（{0}）",
+		"installVsixBlocked": "安装扩展 VSIX（{0}）"
+	},
+	"vs/workbench/contrib/update/browser/update": {
+		"idleUpdateDidNotInstall": "{0} 未能完成自动更新到 {1}。请重试或手动下载。",
+		"downloadManually": "手动下载",
+		"versionIsAvailableNotWritable": "版本 {0} 已推出。请将 AppImage 移到可写入的文件夹（例如 ~/Applications）以启用自动更新。"
+	},
+	"vs/workbench/services/extensions/common/abstractExtensionService": {
+		"extensionService.remoteConnectionLossExhausted": "远程扩展主机在过去 5 分钟内尝试 3 次后仍无法启动或保持连接。"
+	}
+}

@@ -1,4 +1,7 @@
 {
+	"vs/editor/common/standaloneStrings": {
+		"chatEditing.navigation": "在编辑器中的编辑之间导航，可导航到上一个{0}和下一个{1}，以及接受{2}、拒绝{3}或查看当前更改的差异{4}。"
+	},
 	"vs/editor/browser/services/hoverService/updatableHoverWidget": {
 		"iconLabel.loading": "正在加载..."
 	},
