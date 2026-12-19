@@ -291,10 +291,10 @@ export function writeQuestion({ snapshot, upstream, resolved, unmatched, extensi
     }
   }
 
-  lines.push("### 扩展（6）");
+  lines.push(`### 扩展（${extensions.unmatched.length}）`);
   lines.push("");
-  lines.push("这 6 条来自 Cursor 内置扩展的 `package.nls.json`，不在 `nls.messages.json` 里。官方英文没有唯一对应中文。");
-  lines.push("`cursor-shadow-workspace` 的 package.json 使用了 `%displayName%` 和 `%description%`，语言包能换掉它的显示名。`cursor-always-local` 和 `cursor-retrieval` 的 package.json 写的是英文原文，没有引用这两条 nls，只补翻译 id 不会改变它们现在显示的名字。");
+  lines.push("这些来自 Cursor 内置扩展的 `package.nls.json`，不在 `nls.messages.json` 里。官方英文没有唯一对应中文。");
+  lines.push("`cursor-always-local` 和 `cursor-retrieval` 的 package.json 写的是英文原文，没有引用这两条 nls，只补翻译 id 不会改变它们现在显示的名字。");
   lines.push("");
   for (const item of extensions.unmatched) {
     lines.push(`- \`${item.id} :: ${item.key}\`${item.referenced ? "" : "（package.json 未引用）"}`);

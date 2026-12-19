@@ -134,7 +134,7 @@
 		"glass.project.document.view.board": "看板"
 	},
 	"vs/glass/browser/components/editor-panel/project-document/use-project-task-reveal.react": {
-		"glass.project.taskLink.missing": "{0} 已不在笔记中"
+		"glass.project.taskLink.missing": "该任务已不在笔记中"
 	},
 	"vs/glass/browser/components/editor-panel/project-document/use-tracked-task-agent-names.react": {
 		"glass.project.trackedTask.agent": "智能体"

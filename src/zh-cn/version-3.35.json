@@ -1,0 +1,127 @@
+{
+	"vs/code/electron-main/windowOpenPolicy": {
+		"refusedUnreadableLink": "{0} 没有打开无法读取的链接。",
+		"refusedAppLink": "{0} 没有打开 {1} 链接。"
+	},
+	"vs/editor/contrib/cHover/browser/hoverWidget": {
+		"selectionHoverActions": "所选内容操作"
+	},
+	"vs/glass/browser/components/ftux-wizard/ftux-wizard-connect-landing.react": {
+		"glass.ftuxWizard.connect.landed": "{0} 已连接"
+	},
+	"vs/glass/browser/components/ftux-wizard/ftux-wizard-plugin-card.react": {
+		"glass.ftuxWizard.connect.installing": "正在安装…",
+		"glass.ftuxWizard.connect.gettingReady": "正在准备…",
+		"glass.ftuxWizard.connect.openingBrowser": "正在打开浏览器…",
+		"glass.ftuxWizard.connect.waitingForSignIn": "正在等待你登录…",
+		"glass.ftuxWizard.connect.reconnectPlugin": "重新连接 {0}",
+		"glass.ftuxWizard.connect.reconnect": "重新连接",
+		"glass.ftuxWizard.connect.cancelPlugin": "取消连接 {0}"
+	},
+	"vs/glass/browser/components/ftux-wizard/use-ftux-connect-step.react": {
+		"glass.ftuxWizard.connect.configureFailed": "无法配置 {0}，请重试或重新加载窗口。"
+	},
+	"vs/glass/browser/hooks/use-agent-followup.react": {
+		"glassFeedbackSlashCommandTextOnly": "/feedback 只能发送文本。请移除附件后再发送，或不使用 /feedback 而把附件发给智能体。"
+	},
+	"vs/glass/browser/services/glass-agent-migration-service": {
+		"glass.agentMigrationService.failed.workerNotConnected.title": "无法移动聊天",
+		"glass.agentMigrationService.failed.workerNotConnected.description": "此聊天文件夹的工作节点未在此计算机上连接。请稍后再试。",
+		"glass.agentMigrationService.failed.workerNotConnected.descriptionWithoutRetry": "此聊天文件夹的工作节点未在此计算机上连接。"
+	},
+	"vs/glass/browser/services/glass-team-personal-machines-service": {
+		"glass.addToProject.personalMachinesTurnedOff": "你的团队关闭了 Allow personal machines，因此此聊天无法移入此计算机上的项目。请让团队管理员打开它。"
+	},
+	"vs/glass/browser/utils/start-folder-worker-for-move": {
+		"glass.addToProject.folderMissing": "在此计算机上找不到此聊天的文件夹",
+		"glass.addToProject.signInAgain": "请重新登录以移动此聊天"
+	},
+	"vs/platform/environment/node/argvHelper": {
+		"developmentOnlyInput": "已忽略“{0}”: 它仅在开发版本中有效。"
+	},
+	"vs/platform/extensionManagement/common/vsixInstallPolicy": {
+		"extensions.allowed": "指定允许使用的扩展列表。通过限制未经授权的扩展，这有助于保持安全且一致的开发环境。有关如何配置此设置的详细信息，请访问[配置允许的扩展](https://code.visualstudio.com/docs/setup/enterprise#_configure-allowed-extensions)部分。",
+		"extensions.allowed.none": "不允许任何扩展。",
+		"extensions.allowed.all": "允许所有扩展。",
+		"extensions.allowed.policy": "指定允许使用的扩展列表。通过限制未经授权的扩展，这有助于保持安全且一致的开发环境。更多信息: https://code.visualstudio.com/docs/setup/enterprise#_configure-allowed-extensions",
+		"extensions.allow.description": "允许或禁止该扩展。",
+		"extensions.allowed.enable.desc": "允许该扩展。",
+		"extensions.allowed.disable.desc": "不允许该扩展。",
+		"extensions.allowed.disable.stable.desc": "仅允许该扩展的稳定版本。",
+		"extensions.allow.version.description": "允许或禁止该扩展的特定版本。要指定特定于平台的版本，请使用 `platform@1.2.3` 格式，例如 `win32-x64@1.2.3`。支持的平台为 `win32-x64`、`win32-arm64`、`linux-x64`、`linux-arm64`、`linux-armhf`、`alpine-x64`、`alpine-arm64`、`darwin-x64`、`darwin-arm64`",
+		"extension.publisher.allow.description": "允许或禁止来自该发布者的所有扩展。",
+		"extensions.publisher.allowed.enable.desc": "允许来自该发布者的所有扩展。",
+		"extensions.publisher.allowed.disable.desc": "不允许来自该发布者的所有扩展。",
+		"extensions.publisher.allowed.disable.stable.desc": "仅允许来自该发布者的扩展的稳定版本。",
+		"extensions.allow.all.description": "允许或禁止所有扩展。",
+		"extensions.allow.all.enable": "允许所有扩展。",
+		"extensions.allow.all.disable": "禁止所有扩展。",
+		"allowedListBlocksInstall": "“{0}”扩展不在允许列表中。",
+		"adminReasonOrganization": "由你的组织管理",
+		"adminReasonTeam": "由你的团队管理员管理",
+		"vsixInstallBlockedByAdmin": "禁止从 VSIX 文件和文件夹安装扩展。"
+	},
+	"vs/platform/native/electron-main/shellExternalFailure": {
+		"openExternalErrorLinkMessage": "在默认浏览器中打开链接时出错。",
+		"openExternalProgramErrorMessage": "打开外部程序时出错。"
+	},
+	"vs/platform/update/electron-main/darwinLegacyBundleCheck": {
+		"darwinLegacyBundle.switchMessage": "还安装了另一份 {0}",
+		"darwinLegacyBundle.switchDetail": "你打开的是位于“{0}”的副本。位于“{1}”的副本版本相同或更新，并且使用相同的设置和数据。是否切换到它? 之后它可以提议将此副本移到废纸篓。",
+		"darwinLegacyBundle.switchAutomatically": "切换后，再打开此副本时会自动切换。",
+		"darwinLegacyBundle.switch": "切换(&&S)",
+		"darwinLegacyBundle.keepUsingThisCopy": "继续使用此副本(&&K)"
+	},
+	"vs/workbench/contrib/aiConfig/browser/aiconfig.contribution": {
+		"agentStore.directory.description": "Agent Store 在此计算机上存放文件的目录。留空则使用默认位置。当主目录位于较慢的网络文件系统上时使用此项，并选择持久的本地存储。不要使用临时磁盘或其他会按时间清理的存储: {0} 看不到清理操作，会从你的账户中删除已被清掉的文件。不会使用临时目录。必须是绝对路径，并且可以包含 `${uid}`、`${user}`、`${hostname}`、`${home}` 或以 `~/` 开头。该目录必须属于你，并且其他人不能访问。更改此设置后请重新加载窗口。",
+		"agentStore.remoteDirectories.description": "Agent Store 在通过 SSH 连接的远程计算机上存放文件的目录，按优先顺序排列。第一个可用项生效。本地窗口以及其他远程窗口（例如 WSL、容器和隧道）会忽略此设置。每一项都是绝对路径，可以包含 `${uid}`、`${user}`、`${hostname}`、`${home}` 或以 `~/` 开头，也可以是类似 `{ \"path\": \"/data/local/${user}/cursor\", \"volatile\": true }` 的对象，用于会按时间清理的目录。带有该标记的目录或临时目录目前不会使用。不要在没有该标记的情况下列出临时磁盘或其他会按时间清理的存储: {0} 看不到清理操作，会从账户中删除已被清掉的文件。更改此设置后请重新加载窗口。",
+		"agentStore.remoteDirectories.policyDescription": "Agent Store 在通过 SSH 连接的远程计算机上存放文件的目录，以 JSON 数组按优先顺序排列。每一项都必须包含 ${uid}、${user}、${home} 或以 ~/ 开头，这样每个用户都有自己的目录。不要列出临时磁盘或其他会按时间清理的存储: Cursor 看不到清理操作，会从账户中删除已被清掉的文件。"
+	},
+	"vs/workbench/contrib/aiSettings/browser/autorunSettingsValues": {
+		"adminWorkspaceTrustNotice": "你的团队管理员要求启用工作区信任，因此它会保持开启。"
+	},
+	"vs/workbench/contrib/customizeEditor/browser/useCustomizePluginSignIn.react": {
+		"customizeEditor.connectFailed": "无法连接 {0}。"
+	},
+	"vs/workbench/contrib/extensions/browser/extensionsWorkbenchService": {
+		"disallowed extensions by admin": "某些扩展已被禁用，因为它们不在允许列表中。"
+	},
+	"vs/workbench/contrib/extensions/electron-sandbox/extensionHostInspectorRelaunch": {
+		"extensionHostInspectorUnavailable": "{0} 的发行版本不允许调试器开关。调试或分析扩展宿主需要使用 --inspect-extensions 重新启动，因此这仅在开发版本中有效。"
+	},
+	"vs/workbench/contrib/llmGatewayStatus/browser/llmGatewayStatusBar.contribution": {
+		"llmGateway.showStatus": "LLM Gateway: 显示状态"
+	},
+	"vs/workbench/contrib/tasks/browser/runAutomaticTasks": {
+		"task.allowAutomaticTasks.off": "从不",
+		"task.allowAutomaticTasks": "启用自动任务 - 请注意，任务将不会在不受信任的工作区中运行。仅用户设置生效: 工作区和文件夹设置不能更改此项。"
+	},
+	"vs/workbench/contrib/terminal/common/terminalConfiguration": {
+		"terminal.integrated.windowsUseConptyDll": "是否使用 VS Code 附带的实验性 conpty.dll (v1.25.260303002)，而不是与 Windows 捆绑的文件。在 Windows 版本低于 18309 时忽略此设置: 这些版本始终使用捆绑的 DLL，不受此设置和 `cursor_conpty_dll_enabled` 功能标志影响。在 Windows 18309 及以上版本中，默认值跟随该标志（当前为 false）；用户显式设置的值始终优先。"
+	},
+	"vs/workbench/contrib/terminalContrib/suggest/browser/terminalSuggestStatusBar": {
+		"workbench.action.terminal.changeSelectionMode.never": "选择模式: 无",
+		"workbench.action.terminal.changeSelectionMode.never.tooltip": "在按下向下键之前不选择顶部建议，之后可用 Tab 或 Enter 接受该建议。激活以更改。",
+		"workbench.action.terminal.changeSelectionMode.partial": "选择模式: 部分（Tab）",
+		"workbench.action.terminal.changeSelectionMode.partial.tooltip": "部分选择顶部建议，建议可见时可用 Tab 接受。激活以更改。",
+		"workbench.action.terminal.changeSelectionMode.always": "选择模式: 始终（Tab 或 Enter）",
+		"workbench.action.terminal.changeSelectionMode.always.tooltip": "始终选择顶部建议，建议可见时可用 Tab 或 Enter 接受。激活以更改。",
+		"workbench.action.terminal.doNotShowSuggestOnType": "除非显式触发，否则不显示 IntelliSense。这会禁用快速建议和触发字符建议设置。",
+		"workbench.action.terminal.showSuggestOnType": "键入时显示 IntelliSense。这会启用命令和参数的快速建议，以及触发字符建议设置。"
+	},
+	"vs/workbench/contrib/terminalContrib/suggest/common/terminalSuggestConfiguration": {
+		"suggest.provider.pwsh.description": "启用或禁用基于 PowerShell 脚本的提供程序。这会启用 PowerShell 专用的参数补全。",
+		"suggest.provider.pwsh.deprecation": "由于存在性能问题，此项已弃用，即将推出的 LSP 提供程序将取代它。",
+		"suggest.provider.description": "是否启用此提供程序。"
+	},
+	"vs/workbench/contrib/typeHierarchy/common/typeHierarchy": {
+		"editorHasTypeHierarchyProvider": "类型层次结构提供程序是否可用"
+	},
+	"vs/workbench/contrib/url/browser/gitCloneLinkConfirmation": {
+		"refusedCloneLink": "无法安全显示此克隆链接，因此没有克隆任何内容。"
+	},
+	"vs/workbench/services/cursorAuth/browser/authenticationService.contribution": {
+		"cursorOrbitAgentsWindowConfigurationTitle": "Orbit 智能体窗口",
+		"cursor.orbit.moltenAgentsWindow": "仅 Cursor Orbit: 智能体窗口是否可以打开 Molten（通过设备管理设置）。仅当部署也为相应账户打开 Molten 时，才会打开 Molten。未设置或为 false 时，智能体窗口使用内置版本。"
+	}
+}

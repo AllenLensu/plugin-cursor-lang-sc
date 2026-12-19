@@ -3,10 +3,10 @@
 自动复用已经做完。下面这些我没有编中文。同一组如果能用一条规则说完，直接给规则就行。
 
 已放进语言包的：
-- 官方同模块同键：10934
-- 同键且英文相同：84
-- 英文完全一致且官方只有一条中文：237
-- 手写覆盖：2599
+- 官方同模块同键：10869
+- 同键且英文相同：86
+- 英文完全一致且官方只有一条中文：241
+- 手写覆盖：2586
 - 仍无译文：0 个核心键，另加 4 条内置扩展显示名
 
 词表（只用于自动复用，没有拿来猜缺口）：Agent / Agents → 智能体，Chat → 聊天。Cursor、MCP、Claude、Codex、Copilot、Composer，以及字面 Glass，保持英文。编辑器光标的「Cursor」我没有改成英文，仍用官方的「光标」，见后面那一问。
@@ -81,6 +81,15 @@
 - `vs/glass/browser/contributions/glassRemoteControlStartBlockContribution :: glass.remoteControl.startBlock.cliOverrideTooOld`（英文里的 Agent 没有落到「智能体」）
   英文：Remote Control can't start on this computer. The Cursor Agent CLI set in CURSOR_AGENT_WORKER_CLI_PATH is too old to keep its key private. Point it at a newer build or unset it.
   现用：远程控制无法在这台计算机上启动。环境变量 CURSOR_AGENT_WORKER_CLI_PATH 所指定的 Cursor Agent CLI 太旧，无法保证密钥私密。请改为指向更新的版本，或取消该设置。
+- `vs/workbench/contrib/aiConfig/browser/aiconfig.contribution :: agentStore.directory.description`（英文里的 Agent 没有落到「智能体」）
+  英文：Directory where Agent Store keeps its files on this machine. Leave empty for the default. Use it when the home directory is on a slow network filesystem, and choose persistent local storage. Do not use a scratch disk or other storage that is purged by age: {0} cannot see the purge and would delete the purged files from your account. A temporary directory is not used. Must be absolute, and may contain `${uid}`, `${user}`, `${hostname}`, `${home}` or a leading `~/`. The directory must belong to you with no access for anyone else. Reload the window after changing this setting.
+  现用：Agent Store 在此计算机上存放文件的目录。留空则使用默认位置。当主目录位于较慢的网络文件系统上时使用此项，并选择持久的本地存储。不要使用临时磁盘或其他会按时间清理的存储: {0} 看不到清理操作，会从你的账户中删除已被清掉的文件。不会使用临时目录。必须是绝对路径，并且可以包含 `${uid}`、`${user}`、`${hostname}`、`${home}` 或以 `~/` 开头。该目录必须属于你，并且其他人不能访问。更改此设置后请重新加载窗口。
+- `vs/workbench/contrib/aiConfig/browser/aiconfig.contribution :: agentStore.remoteDirectories.description`（英文里的 Agent 没有落到「智能体」）
+  英文：Directories where Agent Store keeps its files on remote machines reached over SSH, in order of preference. The first usable entry wins. Local windows and other remote windows, such as WSL, containers and tunnels, ignore this setting. Each entry is an absolute path that may contain `${uid}`, `${user}`, `${hostname}`, `${home}` or a leading `~/`, or an object such as `{ "path": "/data/local/${user}/cursor", "volatile": true }` for a directory that is purged by age. A directory that is marked that way, or is a temporary directory, is not used yet. Do not list a scratch disk or other storage that is purged by age without that mark: {0} cannot see the purge and would delete the purged files from the account. Reload the window after changing this setting.
+  现用：Agent Store 在通过 SSH 连接的远程计算机上存放文件的目录，按优先顺序排列。第一个可用项生效。本地窗口以及其他远程窗口（例如 WSL、容器和隧道）会忽略此设置。每一项都是绝对路径，可以包含 `${uid}`、`${user}`、`${hostname}`、`${home}` 或以 `~/` 开头，也可以是类似 `{ "path": "/data/local/${user}/cursor", "volatile": true }` 的对象，用于会按时间清理的目录。带有该标记的目录或临时目录目前不会使用。不要在没有该标记的情况下列出临时磁盘或其他会按时间清理的存储: {0} 看不到清理操作，会从账户中删除已被清掉的文件。更改此设置后请重新加载窗口。
+- `vs/workbench/contrib/aiConfig/browser/aiconfig.contribution :: agentStore.remoteDirectories.policyDescription`（英文里的 Agent 没有落到「智能体」）
+  英文：Directories where Agent Store keeps its files on remote machines reached over SSH, as a JSON array in order of preference. Each entry must contain ${uid}, ${user}, ${home} or a leading ~/ so every user gets a directory of their own. Do not list a scratch disk or other storage that is purged by age: Cursor cannot see the purge and would delete the purged files from the account.
+  现用：Agent Store 在通过 SSH 连接的远程计算机上存放文件的目录，以 JSON 数组按优先顺序排列。每一项都必须包含 ${uid}、${user}、${home} 或以 ~/ 开头，这样每个用户都有自己的目录。不要列出临时磁盘或其他会按时间清理的存储: Cursor 看不到清理操作，会从账户中删除已被清掉的文件。
 
 ## 大写 Cursor：光标，还是产品名
 
@@ -246,14 +255,12 @@
 - 1 键：Reddit
 - 1 键：Search loaded scripts by name
 - 1 键：Some extensions are disabled because they are configured not to be allowed.
-- 1 键：Some extensions are disabled because they are not allowed by your system administrator.
 - 1 键：SpaceX Airlock
 - 1 键：SSH
 - 1 键：TikTok
 - 1 键：Toggle Keyboard Shortcuts Troubleshooting
 - 1 键：Url → URL
 - 1 键：VSIX
-- 1 键：Windsurf
 - 1 键：WSL
 - 1 键：X (Twitter)
 - 1 键：YouTube
@@ -280,10 +287,10 @@
 
 没有。
 
-### 扩展（6）
+### 扩展（4）
 
-这 6 条来自 Cursor 内置扩展的 `package.nls.json`，不在 `nls.messages.json` 里。官方英文没有唯一对应中文。
-`cursor-shadow-workspace` 的 package.json 使用了 `%displayName%` 和 `%description%`，语言包能换掉它的显示名。`cursor-always-local` 和 `cursor-retrieval` 的 package.json 写的是英文原文，没有引用这两条 nls，只补翻译 id 不会改变它们现在显示的名字。
+这些来自 Cursor 内置扩展的 `package.nls.json`，不在 `nls.messages.json` 里。官方英文没有唯一对应中文。
+`cursor-always-local` 和 `cursor-retrieval` 的 package.json 写的是英文原文，没有引用这两条 nls，只补翻译 id 不会改变它们现在显示的名字。
 
 - `anysphere.cursor-always-local :: displayName`（package.json 未引用）
   英文：Cursor Always Local

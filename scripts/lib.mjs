@@ -20,7 +20,6 @@ export const MENUBAR_SOURCE_MODULE = "vs/platform/menubar/electron-main/menubar"
 export const CURSOR_EXTENSIONS = [
   ["anysphere.cursor-always-local", "cursor-always-local"],
   ["anysphere.cursor-retrieval", "cursor-retrieval"],
-  ["anysphere.cursor-shadow-workspace", "cursor-shadow-workspace"],
 ];
 
 export const COPYRIGHT = [

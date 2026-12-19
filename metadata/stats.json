@@ -1,8 +1,8 @@
 {
-	"baseline": 10934,
-	"sameKey": 84,
-	"englishText": 237,
-	"authored": 2599,
+	"baseline": 10869,
+	"sameKey": 86,
+	"englishText": 241,
+	"authored": 2586,
 	"unmatched": 0,
 	"omitted": 10,
 	"glossary": 1,
@@ -10,7 +10,6 @@
 	"extensionUnmatched": 4,
 	"cursorExtensions": [
 		"anysphere.cursor-always-local",
-		"anysphere.cursor-retrieval",
-		"anysphere.cursor-shadow-workspace"
+		"anysphere.cursor-retrieval"
 	]
 }

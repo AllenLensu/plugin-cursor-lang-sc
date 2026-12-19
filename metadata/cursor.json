@@ -1,9 +1,9 @@
 {
-	"cursorVersion": "3.33.38",
-	"vscodeVersion": "1.147.0",
-	"commit": "a8bfc87b85413db79ee7568771c0de26b85f5150",
-	"keyCount": 13864,
-	"messageCount": 14684,
+	"cursorVersion": "3.35.11",
+	"vscodeVersion": "1.150.0",
+	"commit": "5f33098fd15d430a926ed47b4670d4ee2d1ee800",
+	"keyCount": 13792,
+	"messageCount": 14602,
 	"duplicateCount": 11,
 	"duplicates": [
 		{
@@ -62,7 +62,7 @@
 			"english": "Feature flag \"{0}\" overridden to disabled"
 		}
 	],
-	"moduleCount": 1374,
+	"moduleCount": 1367,
 	"order": [
 		"vs/base/browser/ui/actionbar/actionViewItems",
 		"vs/base/browser/ui/button/button",
@@ -90,6 +90,7 @@
 		"vs/base/node/zip",
 		"vs/code/electron-main/app",
 		"vs/code/electron-main/main",
+		"vs/code/electron-main/windowOpenPolicy",
 		"vs/code/electron-sandbox/processExplorer/processExplorerMain",
 		"vs/code/electron-utility/mcpProcess/mcpProcessMain",
 		"vs/code/electron-utility/sharedProcess/sharedProcessMain",
@@ -127,6 +128,7 @@
 		"vs/editor/contrib/bracketMatching/browser/bracketMatching",
 		"vs/editor/contrib/caretOperations/browser/caretOperations",
 		"vs/editor/contrib/caretOperations/browser/transpose",
+		"vs/editor/contrib/cHover/browser/hoverWidget",
 		"vs/editor/contrib/clipboard/browser/clipboard",
 		"vs/editor/contrib/codeAction/browser/codeAction",
 		"vs/editor/contrib/codeAction/browser/codeActionCommands",
@@ -261,7 +263,6 @@
 		"vs/glass/browser/components/agent-panel/components/project-invite-button.react",
 		"vs/glass/browser/components/agent-panel/components/project-members-stack.react",
 		"vs/glass/browser/components/agent-panel/components/project-person-mentions.react",
-		"vs/glass/browser/components/agent-panel/components/project-prs-header-button.react",
 		"vs/glass/browser/components/agent-panel/components/project-subagent-add-tab-menu.react",
 		"vs/glass/browser/components/agent-panel/components/questionnaire-collapsed-pill.react",
 		"vs/glass/browser/components/agent-panel/components/questionnaire-tray.react",
@@ -306,7 +307,6 @@
 		"vs/glass/browser/components/editor-panel/project-document/project-notes-header.react",
 		"vs/glass/browser/components/editor-panel/project-document/project-task-add-to-chat.react",
 		"vs/glass/browser/components/editor-panel/project-document/project-task-agent-stack.react",
-		"vs/glass/browser/components/editor-panel/project-document/project-task-agent-status.react",
 		"vs/glass/browser/components/editor-panel/project-document/project-task-chips.react",
 		"vs/glass/browser/components/editor-panel/project-document/project-task-context-menu.react",
 		"vs/glass/browser/components/editor-panel/project-document/project-task-filter-fields",
@@ -330,6 +330,7 @@
 		"vs/glass/browser/components/editor-panel/terminal-tab/terminal-list.react",
 		"vs/glass/browser/components/editor-panel/terminal-tab/terminal-tab-content.react",
 		"vs/glass/browser/components/ftux-wizard/ftux-wizard-attribution-step.react",
+		"vs/glass/browser/components/ftux-wizard/ftux-wizard-connect-landing.react",
 		"vs/glass/browser/components/ftux-wizard/ftux-wizard-connect-step.react",
 		"vs/glass/browser/components/ftux-wizard/ftux-wizard-first-action-step.react",
 		"vs/glass/browser/components/ftux-wizard/ftux-wizard-loading-step.react",
@@ -384,6 +385,7 @@
 		"vs/glass/browser/services/glass-agent-migration-service",
 		"vs/glass/browser/services/glass-placement-grants-add-folder",
 		"vs/glass/browser/services/glass-placement-grants-service",
+		"vs/glass/browser/services/glass-team-personal-machines-service",
 		"vs/glass/browser/services/glass-workspace-lsp-service",
 		"vs/glass/browser/services/notification/glass-archive-agent-undo-service",
 		"vs/glass/browser/services/permalink/glass-permalink-actions",
@@ -458,6 +460,7 @@
 		"vs/platform/mcpProcess/electron-main/mcpProcess",
 		"vs/platform/menubar/electron-main/menubar",
 		"vs/platform/native/electron-main/nativeHostMainService",
+		"vs/platform/native/electron-main/shellExternalFailure",
 		"vs/platform/process/electron-main/processMainService",
 		"vs/platform/quickinput/browser/commandsQuickAccess",
 		"vs/platform/quickinput/browser/helpQuickAccess",
@@ -467,8 +470,6 @@
 		"vs/platform/quickinput/browser/quickInputTree",
 		"vs/platform/quickinput/browser/quickInputUtils",
 		"vs/platform/quickinput/browser/quickPickPin",
-		"vs/platform/remoteTunnel/common/remoteTunnel",
-		"vs/platform/remoteTunnel/node/remoteTunnelService",
 		"vs/platform/request/common/request",
 		"vs/platform/shell/node/shellEnv",
 		"vs/platform/spacexMode/electron-main/signInLogMainService",
@@ -506,7 +507,6 @@
 		"vs/platform/update/electron-main/updateService.linux",
 		"vs/platform/userDataProfile/common/userDataProfile",
 		"vs/platform/userDataSync/common/userDataSync",
-		"vs/platform/userDataSync/common/userDataSyncLog",
 		"vs/platform/utilityHost/common/utilityHostCpuProfileCommands",
 		"vs/platform/windows/electron-main/windowImpl",
 		"vs/platform/windows/electron-main/windowsMainService",
@@ -652,13 +652,12 @@
 		"vs/workbench/contrib/agents/browser/agentsActions",
 		"vs/workbench/contrib/agents/browser/agentSessionSearch",
 		"vs/workbench/contrib/agents/browser/agentsQuickAccess",
-		"vs/workbench/contrib/agents/browser/components/AgentSidebarFooter",
-		"vs/workbench/contrib/agents/browser/components/agentSidebarGrokBuildUnboxingReplay",
 		"vs/workbench/contrib/agents/browser/components/AgentSidebarUpdateButton",
 		"vs/workbench/contrib/agents/common/agentsContextKeys",
 		"vs/workbench/contrib/aiConfig/browser/aiconfig.contribution",
 		"vs/workbench/contrib/airlock/electron-sandbox/airlockAttach",
 		"vs/workbench/contrib/airlock/electron-sandbox/airlockConnect.contribution",
+		"vs/workbench/contrib/aiSettings/browser/autorunSettingsValues",
 		"vs/workbench/contrib/aiSettings/browser/react/indexing-config.react",
 		"vs/workbench/contrib/analytics/browser/aiCodeTrackingActions.contribution",
 		"vs/workbench/contrib/analytics/browser/aiCodeTrackingStatusBar",
@@ -760,6 +759,7 @@
 		"vs/workbench/contrib/cursorAiCpp/electron-sandbox/cppAccessibility",
 		"vs/workbench/contrib/cursorAiFeedback/browser/aiFeedbackActions",
 		"vs/workbench/contrib/cursorAiMarkdown/browser/chatFileReferenceContextMenu",
+		"vs/workbench/contrib/cursorAiMarkdown/browser/react/ComposerMarkdownLinkContent.react",
 		"vs/workbench/contrib/cursorBlame/browser/cursorBlame.contribution",
 		"vs/workbench/contrib/cursorExampleUtilityHost/electron-sandbox/exampleUtilityHostCommands",
 		"vs/workbench/contrib/cursorLocalTrace/browser/cursorLocalTrace.contribution",
@@ -775,6 +775,7 @@
 		"vs/workbench/contrib/customizeEditor/browser/customizeEditor.contribution",
 		"vs/workbench/contrib/customizeEditor/browser/skillMigrationDevCommands",
 		"vs/workbench/contrib/customizeEditor/browser/skillPublishEditorTitle",
+		"vs/workbench/contrib/customizeEditor/browser/useCustomizePluginSignIn.react",
 		"vs/workbench/contrib/debug/browser/baseDebugView",
 		"vs/workbench/contrib/debug/browser/breakpointEditorContribution",
 		"vs/workbench/contrib/debug/browser/breakpointsView",
@@ -854,7 +855,6 @@
 		"vs/workbench/contrib/extensions/browser/fileBasedRecommendations",
 		"vs/workbench/contrib/extensions/browser/maliciousExtensionChecker",
 		"vs/workbench/contrib/extensions/browser/showRuntimeExtensionsAction",
-		"vs/workbench/contrib/extensions/browser/webRecommendations",
 		"vs/workbench/contrib/extensions/browser/workspaceRecommendations",
 		"vs/workbench/contrib/extensions/common/extensions",
 		"vs/workbench/contrib/extensions/common/extensionsFileTemplate",
@@ -863,6 +863,7 @@
 		"vs/workbench/contrib/extensions/common/reportExtensionIssueAction",
 		"vs/workbench/contrib/extensions/common/runtimeExtensionsInput",
 		"vs/workbench/contrib/extensions/electron-sandbox/debugExtensionHostAction",
+		"vs/workbench/contrib/extensions/electron-sandbox/extensionHostInspectorRelaunch",
 		"vs/workbench/contrib/extensions/electron-sandbox/extensionMonitor.contribution",
 		"vs/workbench/contrib/extensions/electron-sandbox/extensionProfileService",
 		"vs/workbench/contrib/extensions/electron-sandbox/extensions.contribution",
@@ -909,6 +910,7 @@
 		"vs/workbench/contrib/limitIndicator/browser/limitIndicator.contribution",
 		"vs/workbench/contrib/list/browser/listResizeColumnAction",
 		"vs/workbench/contrib/list/browser/tableColumnResizeQuickPick",
+		"vs/workbench/contrib/llmGatewayStatus/browser/llmGatewayStatusBar.contribution",
 		"vs/workbench/contrib/localHistory/browser/localHistory",
 		"vs/workbench/contrib/localHistory/browser/localHistoryCommands",
 		"vs/workbench/contrib/localHistory/browser/localHistoryTimeline",
@@ -928,9 +930,7 @@
 		"vs/workbench/contrib/markers/browser/markersTreeViewer",
 		"vs/workbench/contrib/markers/browser/markersView",
 		"vs/workbench/contrib/markers/browser/messages",
-		"vs/workbench/contrib/mcp/common/discovery/nativeMcpDiscoveryAbstract",
 		"vs/workbench/contrib/mcp/common/mcpConfigPathsService",
-		"vs/workbench/contrib/mcp/common/mcpConfiguration",
 		"vs/workbench/contrib/mcp/common/mcpRegistry",
 		"vs/workbench/contrib/mcp/common/mcpServer",
 		"vs/workbench/contrib/mcp/common/mcpServerConnection",
@@ -980,7 +980,6 @@
 		"vs/workbench/contrib/notebook/browser/contrib/notebookVariables/notebookVariablesTree",
 		"vs/workbench/contrib/notebook/browser/contrib/notebookVariables/notebookVariablesView",
 		"vs/workbench/contrib/notebook/browser/contrib/outline/notebookOutline",
-		"vs/workbench/contrib/notebook/browser/contrib/profile/notebookProfile",
 		"vs/workbench/contrib/notebook/browser/contrib/saveParticipants/saveParticipants",
 		"vs/workbench/contrib/notebook/browser/contrib/troubleshoot/layout",
 		"vs/workbench/contrib/notebook/browser/controller/cellOperations",
@@ -1011,7 +1010,6 @@
 		"vs/workbench/contrib/notebook/browser/notebookIcons",
 		"vs/workbench/contrib/notebook/browser/services/notebookExecutionServiceImpl",
 		"vs/workbench/contrib/notebook/browser/services/notebookKernelHistoryServiceImpl",
-		"vs/workbench/contrib/notebook/browser/services/notebookKeymapServiceImpl",
 		"vs/workbench/contrib/notebook/browser/services/notebookLoggingServiceImpl",
 		"vs/workbench/contrib/notebook/browser/services/notebookServiceImpl",
 		"vs/workbench/contrib/notebook/browser/view/cellParts/cellEditorOptions",
@@ -1074,13 +1072,11 @@
 		"vs/workbench/contrib/remote/browser/remoteExplorer",
 		"vs/workbench/contrib/remote/browser/remoteIcons",
 		"vs/workbench/contrib/remote/browser/remoteIndicator",
-		"vs/workbench/contrib/remote/browser/tunnelFactory",
 		"vs/workbench/contrib/remote/browser/tunnelView",
 		"vs/workbench/contrib/remote/common/remote.contribution",
 		"vs/workbench/contrib/remote/common/spaceXModeRemoteDefaults",
 		"vs/workbench/contrib/remote/electron-sandbox/remote.contribution",
 		"vs/workbench/contrib/remote/electron-sandbox/remote.cursor.contribution",
-		"vs/workbench/contrib/remoteTunnel/electron-sandbox/remoteTunnel.contribution",
 		"vs/workbench/contrib/replNotebook/browser/repl.contribution",
 		"vs/workbench/contrib/replNotebook/browser/replEditor",
 		"vs/workbench/contrib/replNotebook/browser/replEditorAccessibilityHelp",
@@ -1127,8 +1123,6 @@
 		"vs/workbench/contrib/searchEditor/browser/searchEditor",
 		"vs/workbench/contrib/searchEditor/browser/searchEditorInput",
 		"vs/workbench/contrib/searchEditor/browser/searchEditorSerialization",
-		"vs/workbench/contrib/share/browser/share.contribution",
-		"vs/workbench/contrib/share/browser/shareService",
 		"vs/workbench/contrib/snippets/browser/commands/abstractSnippetsActions",
 		"vs/workbench/contrib/snippets/browser/commands/configureSnippets",
 		"vs/workbench/contrib/snippets/browser/commands/fileTemplateSnippets",
@@ -1224,6 +1218,7 @@
 		"vs/workbench/contrib/terminalContrib/stickyScroll/common/terminalStickyScrollConfiguration",
 		"vs/workbench/contrib/terminalContrib/suggest/browser/terminal.suggest.contribution",
 		"vs/workbench/contrib/terminalContrib/suggest/browser/terminalSuggestAddon",
+		"vs/workbench/contrib/terminalContrib/suggest/browser/terminalSuggestStatusBar",
 		"vs/workbench/contrib/terminalContrib/suggest/browser/terminalSymbolIcons",
 		"vs/workbench/contrib/terminalContrib/suggest/common/terminalSuggestConfiguration",
 		"vs/workbench/contrib/terminalContrib/wslRecommendation/browser/terminal.wslRecommendation.contribution",
@@ -1264,14 +1259,13 @@
 		"vs/workbench/contrib/tracing/browser/internalReportMenuAction",
 		"vs/workbench/contrib/tracing/browser/sessionRecordingStatusBar",
 		"vs/workbench/contrib/tracing/electron-sandbox/tracing.contribution",
-		"vs/workbench/contrib/typeHierarchy/browser/typeHierarchy.contribution",
-		"vs/workbench/contrib/typeHierarchy/browser/typeHierarchyPeek",
-		"vs/workbench/contrib/typeHierarchy/browser/typeHierarchyTree",
+		"vs/workbench/contrib/typeHierarchy/common/typeHierarchy",
 		"vs/workbench/contrib/ui/browser/aiInput/plugins/mentions/MentionNode",
 		"vs/workbench/contrib/ui/browser/buttons/AgentsWindowButton",
 		"vs/workbench/contrib/update/browser/update.contribution",
 		"vs/workbench/contrib/update/browser/update",
 		"vs/workbench/contrib/update/browser/updateClientOrOpenUrl",
+		"vs/workbench/contrib/url/browser/gitCloneLinkConfirmation",
 		"vs/workbench/contrib/url/browser/trustedDomains",
 		"vs/workbench/contrib/url/browser/trustedDomainsValidator",
 		"vs/workbench/contrib/url/browser/url.contribution",
@@ -1321,7 +1315,6 @@
 		"vs/workbench/services/agentData/common/projectAgentHeader",
 		"vs/workbench/services/ai/browser/urlOpenToastService",
 		"vs/workbench/services/ai/common/backendUrl",
-		"vs/workbench/services/assignment/common/assignmentService",
 		"vs/workbench/services/authentication/browser/authenticationExtensionsService",
 		"vs/workbench/services/authentication/browser/authenticationService",
 		"vs/workbench/services/auxiliaryWindow/browser/auxiliaryWindowService",
@@ -1633,7 +1626,6 @@
 			"doNotAskAgainRemote": "Allow opening remote paths without asking"
 		},
 		"vs/code/electron-main/main": {
-			"localModeDataImportError": "{0} Data Import Failed",
 			"mainLog": "Main",
 			"orbitDeploymentInvalid": "{0} can't start",
 			"orbitDeploymentUnsetDetail": "{0} needs a managed deployment, and this device has none. Contact your IT administrator.",
@@ -1646,6 +1638,10 @@
 			"startupDataDirError": "Unable to write program user data.",
 			"startupUserDataAndExtensionsDirErrorDetail": "{0}\n\nPlease make sure the following directories are writeable:\n\n{1}",
 			"close": "&&Close"
+		},
+		"vs/code/electron-main/windowOpenPolicy": {
+			"refusedUnreadableLink": "{0} didn't open a link it couldn't read.",
+			"refusedAppLink": "{0} didn't open a {1} link."
 		},
 		"vs/code/electron-sandbox/processExplorer/processExplorerMain": {
 			"name": "Process Name",
@@ -2309,8 +2305,6 @@
 		},
 		"vs/editor/common/editorContextKeys": {
 			"editorTextFocus": "Whether the editor text has focus (cursor is blinking)",
-			"editorHasPromptBar": "Whether the editor has an active prompt bar",
-			"editorPromptBarFocused": "Whether the editor prompt bar input has focus",
 			"editorFocus": "Whether the editor or an editor widget has focus (e.g. focus is in the find widget)",
 			"textInputFocus": "Whether an editor or a rich text input has focus (cursor is blinking)",
 			"editorReadonly": "Whether the editor is read-only",
@@ -2494,6 +2488,9 @@
 		},
 		"vs/editor/contrib/caretOperations/browser/transpose": {
 			"transposeLetters.label": "Transpose Letters"
+		},
+		"vs/editor/contrib/cHover/browser/hoverWidget": {
+			"selectionHoverActions": "Selection actions"
 		},
 		"vs/editor/contrib/clipboard/browser/clipboard": {
 			"miCut": "Cu&&t",
@@ -3219,11 +3216,8 @@
 		"vs/editor/contrib/rename/browser/renameWidget": {
 			"renameInputVisible": "Whether the rename input widget is visible",
 			"renameInputFocused": "Whether the rename input widget is focused",
-			"label": "{0} to Rename, {1} to Preview",
-			"renameSuggestionsReceivedAria": "Received {0} rename suggestions",
 			"renameAriaLabel": "Rename input. Type new name and press Enter to commit.",
-			"generateRenameSuggestionsButton": "Generate new name suggestions",
-			"cancelRenameSuggestionsButton": "Cancel"
+			"label": "{0} to Rename, {1} to Preview"
 		},
 		"vs/editor/contrib/smartSelect/browser/smartSelect": {
 			"miSmartSelectGrow": "&&Expand Selection",
@@ -3708,11 +3702,6 @@
 		"vs/glass/browser/components/agent-panel/components/project-person-mentions.react": {
 			"glass.projectMembers.unknownName": "Teammate"
 		},
-		"vs/glass/browser/components/agent-panel/components/project-prs-header-button.react": {
-			"glass.project.prIndex.headerButton": "Pull Requests",
-			"glass.project.prIndex.headerButton.blocked": "{0}: A pull request is blocked",
-			"glass.project.prIndex.headerButton.ready": "{0}: A pull request is ready to merge"
-		},
 		"vs/glass/browser/components/agent-panel/components/project-subagent-add-tab-menu.react": {
 			"glass.agentPanel.noAgentsFound": "No agents found",
 			"glass.agentPanel.agentsSection": "Agents"
@@ -3946,13 +3935,6 @@
 			"glass.project.task.agents": "Agents",
 			"glass.project.agentChip.loadingName": "Loading…"
 		},
-		"vs/glass/browser/components/editor-panel/project-document/project-task-agent-status.react": {
-			"glass.project.task.agentStatus.error": "Agent failed",
-			"glass.project.task.agentStatus.needsAttention": "Agent needs attention",
-			"glass.project.task.agentStatus.working": "Agent working",
-			"glass.project.task.agentStatus.idle": "No agent working",
-			"glass.project.task.agentStatus.none": "No linked agent"
-		},
 		"vs/glass/browser/components/editor-panel/project-document/project-task-chips.react": {
 			"glass.project.agentChip.loadingName": "Loading…"
 		},
@@ -4035,7 +4017,7 @@
 			"glass.project.document.view.brain": "Brain"
 		},
 		"vs/glass/browser/components/editor-panel/project-document/use-project-task-reveal.react": {
-			"glass.project.taskLink.missing": "{0} is no longer in the notes"
+			"glass.project.taskLink.missing": "That task is no longer in the notes"
 		},
 		"vs/glass/browser/components/editor-panel/project-item-add-to-chat.react": {
 			"glass.project.addToChat": "Add to Chat"
@@ -4087,6 +4069,9 @@
 			"glass.ftuxWizard.attribution.option.friendColleague": "Friend or colleague",
 			"glass.ftuxWizard.attribution.option.aiAssistant": "AI assistant"
 		},
+		"vs/glass/browser/components/ftux-wizard/ftux-wizard-connect-landing.react": {
+			"glass.ftuxWizard.connect.landed": "{0} connected"
+		},
 		"vs/glass/browser/components/ftux-wizard/ftux-wizard-connect-step.react": {
 			"glass.ftuxWizard.connect.title": "Connect your tools",
 			"glass.ftuxWizard.connect.continue": "Continue"
@@ -4101,11 +4086,18 @@
 			"glass.ftuxWizard.ariaLabel": "First-time setup"
 		},
 		"vs/glass/browser/components/ftux-wizard/ftux-wizard-plugin-card.react": {
-			"glass.ftuxWizard.connect.signInInBrowser": "Sign in in browser",
+			"glass.ftuxWizard.connect.installing": "Installing…",
+			"glass.ftuxWizard.connect.gettingReady": "Getting ready…",
+			"glass.ftuxWizard.connect.openingBrowser": "Opening your browser…",
+			"glass.ftuxWizard.connect.waitingForSignIn": "Waiting for you to sign in…",
+			"glass.ftuxWizard.connect.connecting": "Connecting…",
+			"glass.ftuxWizard.connect.connected": "Connected",
 			"glass.ftuxWizard.connect.connectPlugin": "Connect {0}",
 			"glass.ftuxWizard.connect.connect": "Connect",
-			"glass.ftuxWizard.connect.connecting": "Connecting…",
-			"glass.ftuxWizard.connect.connected": "Connected"
+			"glass.ftuxWizard.connect.reconnectPlugin": "Reconnect {0}",
+			"glass.ftuxWizard.connect.reconnect": "Reconnect",
+			"glass.ftuxWizard.connect.cancelPlugin": "Cancel connecting {0}",
+			"glass.ftuxWizard.connect.cancel": "Cancel"
 		},
 		"vs/glass/browser/components/ftux-wizard/ftux-wizard-purpose-step.react": {
 			"glass.ftuxWizard.purpose.title": "What brings you here today?",
@@ -4131,6 +4123,7 @@
 		},
 		"vs/glass/browser/components/ftux-wizard/use-ftux-connect-step.react": {
 			"glass.ftuxWizard.connect.addFailed": "Couldn't add {0}.",
+			"glass.ftuxWizard.connect.configureFailed": "Failed to configure {0}, please try again or reload the window.",
 			"glass.ftuxWizard.connect.connectFailed": "Couldn't connect {0}."
 		},
 		"vs/glass/browser/components/glass-settings/projects-credit-balance-section.react": {
@@ -4211,7 +4204,6 @@
 			"glass.projectBot.color.red": "Red",
 			"glass.projectBot.color.orange": "Orange",
 			"glass.projectBot.color.yellow": "Yellow",
-			"glass.projectBot.color.lemon": "Lemon",
 			"glass.projectBot.color.green": "Green",
 			"glass.projectBot.color.cyan": "Cyan",
 			"glass.projectBot.color.blue": "Blue",
@@ -4269,6 +4261,7 @@
 		},
 		"vs/glass/browser/hooks/use-agent-followup.react": {
 			"glass.goalTray.editFailed": "Failed to update the goal.",
+			"glassFeedbackSlashCommandTextOnly": "/feedback sends text only. Remove the attachments to send it, or send them to the agent without /feedback.",
 			"glassQueuedMessageImagesStillConverting": "Images are still converting. Please wait and try again.",
 			"glassFollowupSubmitWithoutClearingPromptFailed": "Failed to send follow-up."
 		},
@@ -4454,6 +4447,9 @@
 			"glass.migration.worktreeToLocal.stash": "Stash Changes",
 			"glass.migration.worktreeToLocal.commit": "Commit Changes",
 			"glass.migration.worktreeToLocal.cancel": "Cancel",
+			"glass.agentMigrationService.failed.workerNotConnected.title": "Couldn't move chat",
+			"glass.agentMigrationService.failed.workerNotConnected.description": "The worker for this chat's folder isn't connected on this computer. Try again in a moment.",
+			"glass.agentMigrationService.failed.workerNotConnected.descriptionWithoutRetry": "The worker for this chat's folder isn't connected on this computer.",
 			"glass.agentMigrationService.noCloudTargetForPlanBuild": "No cloud destination is available for this chat. If your team uses self-hosted worker pools, make sure a pool is registered for this repository."
 		},
 		"vs/glass/browser/services/glass-placement-grants-add-folder": {
@@ -4471,6 +4467,9 @@
 		},
 		"vs/glass/browser/services/glass-placement-grants-service": {
 			"glass.allowedMachines.addFolder.dialogTitle": "Choose a Folder for This Project"
+		},
+		"vs/glass/browser/services/glass-team-personal-machines-service": {
+			"glass.addToProject.personalMachinesTurnedOff": "Your team turned off Allow personal machines, so this chat can't move into a Project on this computer. Ask a team admin to turn it on."
 		},
 		"vs/glass/browser/services/glass-workspace-lsp-service": {
 			"glassWorkspaceLsp.enableFailed": "Enabled LSP for this workspace, but loading language features failed: {0}",
@@ -4574,6 +4573,8 @@
 			"glass.sideChat.confirmDismissRunning.cancel": "Cancel"
 		},
 		"vs/glass/browser/utils/start-folder-worker-for-move": {
+			"glass.addToProject.folderMissing": "Couldn't find this chat's folder on this computer",
+			"glass.addToProject.signInAgain": "Sign in again to move this chat",
 			"glass.addToProject.addingChat": "Adding chat to {0}…"
 		},
 		"vs/glass/browser/utils/start-project-from-chat": {
@@ -4637,8 +4638,6 @@
 			"accessibilitySignals.diffLineInserted": "Diff Line Inserted",
 			"accessibilitySignals.diffLineDeleted": "Diff Line Deleted",
 			"accessibilitySignals.diffLineModified": "Diff Line Modified",
-			"accessibilitySignals.chatEditModifiedFile": "Chat Edit Modified File",
-			"accessibility.signals.chatEditModifiedFile": "File Modified from Chat Edits",
 			"accessibilitySignals.chatRequestSent": "Chat Request Sent",
 			"accessibility.signals.chatRequestSent": "Chat Request Sent",
 			"accessibilitySignals.chatResponseReceived": "Chat Response Received",
@@ -4934,7 +4933,7 @@
 			"unknownSubCommandOption": "Warning: '{0}' is not in the list of known options for subcommand '{1}'",
 			"unknownOption": "Warning: '{0}' is not in the list of known options, but still passed to Electron/Chromium.",
 			"gotoValidation": "Arguments in `--goto` mode should be in the format of `FILE(:LINE(:CHARACTER))`.",
-			"unhonoredBackendOverride": "Ignoring '--{0}': it works only in development builds."
+			"developmentOnlyInput": "Ignoring '{0}': it works only in development builds."
 		},
 		"vs/platform/extensionManagement/common/abstractExtensionManagementService": {
 			"blocked extension version": "Can't install '{0}@{1}' extension: {2}",
@@ -5014,9 +5013,27 @@
 			"extensions.blockInstallFromVsix.policy": "Block installing extensions from VSIX files. Marketplace installs are unaffected.",
 			"extensions.blockInstallFromVsixExceptions": "Extension IDs (`publisher.name`) that can still be installed from VSIX files while `#extensions.blockInstallFromVsix#` is enabled.",
 			"extensions.blockInstallFromVsixExceptions.policy": "Extension IDs (publisher.name), as a JSON array, that can still be installed from VSIX files while BlockExtensionInstallFromVsix is enabled.",
-			"vsixInstallBlockedByOrganization": "Your organization blocks installing extensions from VSIX files and folders.",
-			"vsixInstallBlockedByTeam": "Your team admin blocks installing extensions from VSIX files and folders.",
-			"vsixInstallBlockedByUser": "Your settings block installing extensions from VSIX files and folders."
+			"extensions.allowed": "Specify a list of extensions that are allowed to use. This helps maintain a secure and consistent development environment by restricting the use of unauthorized extensions. For more information on how to configure this setting, please visit the [Configure Allowed Extensions](https://code.visualstudio.com/docs/setup/enterprise#_configure-allowed-extensions) section.",
+			"extensions.allowed.none": "No extensions are allowed.",
+			"extensions.allowed.all": "All extensions are allowed.",
+			"extensions.allowed.policy": "Specify a list of extensions that are allowed to use. This helps maintain a secure and consistent development environment by restricting the use of unauthorized extensions. More information: https://code.visualstudio.com/docs/setup/enterprise#_configure-allowed-extensions",
+			"extensions.allow.description": "Allow or disallow the extension.",
+			"extensions.allowed.enable.desc": "Extension is allowed.",
+			"extensions.allowed.disable.desc": "Extension is not allowed.",
+			"extensions.allowed.disable.stable.desc": "Allow only stable versions of the extension.",
+			"extensions.allow.version.description": "Allow or disallow specific versions of the extension. To specifcy a platform specific version, use the format `platform@1.2.3`, e.g. `win32-x64@1.2.3`. Supported platforms are `win32-x64`, `win32-arm64`, `linux-x64`, `linux-arm64`, `linux-armhf`, `alpine-x64`, `alpine-arm64`, `darwin-x64`, `darwin-arm64`",
+			"extension.publisher.allow.description": "Allow or disallow all extensions from the publisher.",
+			"extensions.publisher.allowed.enable.desc": "All extensions from the publisher are allowed.",
+			"extensions.publisher.allowed.disable.desc": "All extensions from the publisher are not allowed.",
+			"extensions.publisher.allowed.disable.stable.desc": "Allow only stable versions of the extensions from the publisher.",
+			"extensions.allow.all.description": "Allow or disallow all extensions.",
+			"extensions.allow.all.enable": "Allow all extensions.",
+			"extensions.allow.all.disable": "Disallow all extensions.",
+			"allowedListBlocksInstall": "The '{0}' extension is not in the allowed list.",
+			"adminReasonOrganization": "Managed by your organization",
+			"adminReasonTeam": "Managed by your team admin",
+			"vsixInstallBlockedByUser": "Your settings block installing extensions from VSIX files and folders.",
+			"vsixInstallBlockedByAdmin": "Installing extensions from VSIX files and folders is blocked."
 		},
 		"vs/platform/extensionManagement/node/extensionManagementService": {
 			"dependenciesMismatch": "Cannot install '{0}' extension because its dependencies or extension pack in the Marketplace differ from those in its package",
@@ -5242,10 +5259,14 @@
 			"cancel": "Cancel",
 			"cantCreateBinFolder": "Unable to install the shell command '{0}'.",
 			"warnEscalationUninstall": "{0} will now prompt with 'osascript' for Administrator privileges to uninstall the shell command.",
-			"cantUninstall": "Unable to uninstall the shell command '{0}'.",
+			"cantUninstall": "Unable to uninstall the shell command '{0}'."
+		},
+		"vs/platform/native/electron-main/shellExternalFailure": {
 			"openExternalErrorLinkMessage": "An error occurred opening a link in your default browser.",
 			"openExternalProgramErrorMessage": "An error occurred opening an external program.",
-			"copyLink": "&&Copy Link"
+			"copyLink": "&&Copy Link",
+			"cancel": "Cancel",
+			"ok": "&&OK"
 		},
 		"vs/platform/process/electron-main/processMainService": {
 			"local": "Local",
@@ -5302,16 +5323,6 @@
 			"terminal.commands.pinned": "pinned",
 			"pinCommand": "Pin command",
 			"pinnedCommand": "Pinned command"
-		},
-		"vs/platform/remoteTunnel/common/remoteTunnel": {
-			"remoteTunnelLog": "Remote Tunnel Service"
-		},
-		"vs/platform/remoteTunnel/node/remoteTunnelService": {
-			"remoteTunnelService.building": "Building CLI from sources",
-			"remoteTunnelService.authorizing": "Connecting as {0} ({1})",
-			"remoteTunnelService.openTunnelWithName": "Opening tunnel {0}",
-			"remoteTunnelService.openTunnel": "Opening tunnel",
-			"remoteTunnelService.serviceInstallFailed": "Failed to install tunnel as a service, starting in session..."
 		},
 		"vs/platform/request/common/request": {
 			"httpConfigurationTitle": "HTTP",
@@ -5408,7 +5419,8 @@
 			"launchFail.cwdNotDirectory": "Starting directory (cwd) \"{0}\" is not a directory",
 			"launchFail.cwdDoesNotExist": "Starting directory (cwd) \"{0}\" does not exist",
 			"launchFail.executableDoesNotExist": "Path to shell executable \"{0}\" does not exist",
-			"launchFail.executableIsNotFileOrSymlink": "Path to shell executable \"{0}\" is not a file or a symlink"
+			"launchFail.executableIsNotFileOrSymlink": "Path to shell executable \"{0}\" is not a file or a symlink",
+			"launchFailed.errorMessage": "The terminal process failed to launch: {0}."
 		},
 		"vs/platform/theme/common/colors/baseColors": {
 			"foreground": "Overall foreground color. This color is only used if not overridden by a component.",
@@ -5799,7 +5811,12 @@
 			"darwinLegacyBundle.running": "Quit the older copy of {0} first",
 			"darwinLegacyBundle.runningDetail": "\"{0}\" is running. {1} will offer to move it to the Trash again the next time it starts.",
 			"darwinLegacyBundle.trashFailed": "The older copy could not be moved to the Trash",
-			"darwinLegacyBundle.trashFailedDetail": "You can drag \"{0}\" to the Trash in Finder."
+			"darwinLegacyBundle.trashFailedDetail": "You can drag \"{0}\" to the Trash in Finder.",
+			"darwinLegacyBundle.switchMessage": "Another copy of {0} is installed",
+			"darwinLegacyBundle.switchDetail": "You opened the copy at \"{0}\". The copy at \"{1}\" is the same version or newer and uses the same settings and data. Switch to it? It can then offer to move this copy to the Trash.",
+			"darwinLegacyBundle.switchAutomatically": "After you switch, opening this copy will switch automatically.",
+			"darwinLegacyBundle.switch": "&&Switch",
+			"darwinLegacyBundle.keepUsingThisCopy": "&&Keep Using This Copy"
 		},
 		"vs/platform/update/electron-main/updateService.darwin": {
 			"openLoginItemsSettings": "&&Open System Settings",
@@ -5822,9 +5839,6 @@
 			"settingsSync.ignoredExtensions": "List of extensions to be ignored while synchronizing. The identifier of an extension is always `${publisher}.${name}`. For example: `vscode.csharp`.",
 			"app.extension.identifier.errorMessage": "Expected format '${publisher}.${name}'. Example: 'vscode.csharp'.",
 			"settingsSync.ignoredSettings": "Configure settings to be ignored while synchronizing."
-		},
-		"vs/platform/userDataSync/common/userDataSyncLog": {
-			"userDataSyncLog": "Settings Sync"
 		},
 		"vs/platform/utilityHost/common/utilityHostCpuProfileCommands": {
 			"revealInWindows": "Reveal in File Explorer",
@@ -7495,9 +7509,6 @@
 			"commandHistory": "Controls the number of recently used commands to keep in history for the command palette. Set to 0 to disable command history.",
 			"preserveInput": "Controls whether the last typed input to the command palette should be restored when opening it the next time.",
 			"suggestCommands": "Controls whether the command palette should have a list of commonly used commands.",
-			"askChatLocation": "Controls where the command palette should ask chat questions.",
-			"askChatLocation.chatView": "Ask chat questions in the Chat view.",
-			"askChatLocation.quickChat": "Ask chat questions in Quick Chat.",
 			"enableNaturalLanguageSearch": "Controls whether the command palette should include similar commands. You must have an extension installed that provides Natural Language support.",
 			"closeOnFocusLost": "Controls whether Quick Open should close automatically once it loses focus.",
 			"workbench.quickOpen.preserveInput": "Controls whether the last typed input to Quick Open should be restored when opening it the next time.",
@@ -7899,7 +7910,6 @@
 			"verbosity.notebook": "Provide information about how to focus the cell container or inner editor when a notebook cell is focused.",
 			"verbosity.hover": "Provide information about how to open the hover in an Accessible View.",
 			"verbosity.notification": "Provide information about how to open the notification in an Accessible View.",
-			"verbosity.emptyEditorHint": "Provide information about relevant actions in an empty text editor.",
 			"verbosity.replEditor.description": "Provide information about how to access the REPL editor accessibility help menu when the REPL editor is focused.",
 			"verbosity.comments": "Provide information about actions that can be taken in the comment widget or in a file which contains comments.",
 			"verbosity.diffEditorActive": "Indicate when a diff editor becomes the active editor.",
@@ -7967,8 +7977,6 @@
 			"accessibility.signals.diffLineModified.sound": "Plays a sound when the focus moves to a modified line in Accessible Diff Viewer mode or to the next/previous change.",
 			"accessibility.signals.diffLineDeleted": "Plays a sound / audio cue when the focus moves to an deleted line in Accessible Diff Viewer mode or to the next/previous change.",
 			"accessibility.signals.diffLineDeleted.sound": "Plays a sound when the focus moves to an deleted line in Accessible Diff Viewer mode or to the next/previous change.",
-			"accessibility.signals.chatEditModifiedFile": "Plays a sound / audio cue when revealing a file with changes from chat edits",
-			"accessibility.signals.chatEditModifiedFile.sound": "Plays a sound when revealing a file with changes from chat edits",
 			"accessibility.signals.notebookCellCompleted": "Plays a signal - sound (audio cue) and/or announcement (alert) - when a notebook cell execution is successfully completed.",
 			"accessibility.signals.notebookCellCompleted.sound": "Plays a sound when a notebook cell execution is successfully completed.",
 			"accessibility.signals.notebookCellCompleted.announcement": "Announces when a notebook cell execution is successfully completed.",
@@ -8124,12 +8132,6 @@
 			"agents.mru.placeholder": "Switch between recently used agents",
 			"agents.mru.help": "Switch between recently used agents"
 		},
-		"vs/workbench/contrib/agents/browser/components/AgentSidebarFooter": {
-			"agentSidebarFooter.privateInference": "Private Inference"
-		},
-		"vs/workbench/contrib/agents/browser/components/agentSidebarGrokBuildUnboxingReplay": {
-			"agentSidebar.replayGrokBuildUnboxing": "Replay {0} unboxing"
-		},
 		"vs/workbench/contrib/agents/browser/components/AgentSidebarUpdateButton": {
 			"agentSidebarUpdateButton.tooltip": "Update will apply on quit — click to restart now",
 			"agentSidebarUpdateButton.restartOnlyTooltip": "Update is ready — click to restart",
@@ -8158,6 +8160,9 @@
 			"http2.disable.title": "Disable HTTP/2.0",
 			"http2.disable.description": "Disable HTTP/2 for all requests, and use HTTP/1.1 instead. This increases resource utilization and latency, but is useful behind a corporate proxy that blocks HTTP/2.",
 			"debug.timeoutPrevention.title": "Debug Timeout Prevention",
+			"agentStore.directory.description": "Directory where Agent Store keeps its files on this machine. Leave empty for the default. Use it when the home directory is on a slow network filesystem, and choose persistent local storage. Do not use a scratch disk or other storage that is purged by age: {0} cannot see the purge and would delete the purged files from your account. A temporary directory is not used. Must be absolute, and may contain `${uid}`, `${user}`, `${hostname}`, `${home}` or a leading `~/`. The directory must belong to you with no access for anyone else. Reload the window after changing this setting.",
+			"agentStore.remoteDirectories.description": "Directories where Agent Store keeps its files on remote machines reached over SSH, in order of preference. The first usable entry wins. Local windows and other remote windows, such as WSL, containers and tunnels, ignore this setting. Each entry is an absolute path that may contain `${uid}`, `${user}`, `${hostname}`, `${home}` or a leading `~/`, or an object such as `{ \"path\": \"/data/local/${user}/cursor\", \"volatile\": true }` for a directory that is purged by age. A directory that is marked that way, or is a temporary directory, is not used yet. Do not list a scratch disk or other storage that is purged by age without that mark: {0} cannot see the purge and would delete the purged files from the account. Reload the window after changing this setting.",
+			"agentStore.remoteDirectories.policyDescription": "Directories where Agent Store keeps its files on remote machines reached over SSH, as a JSON array in order of preference. Each entry must contain ${uid}, ${user}, ${home} or a leading ~/ so every user gets a directory of their own. Do not list a scratch disk or other storage that is purged by age: Cursor cannot see the purge and would delete the purged files from the account.",
 			"cursor.composer.planTextSizeScale.matchAgentChat": "Match Agent chat",
 			"cursor.composer.planTextSizeScale.small": "Small",
 			"cursor.composer.planTextSizeScale.defaultSize": "Default",
@@ -8186,6 +8191,9 @@
 		"vs/workbench/contrib/airlock/electron-sandbox/airlockConnect.contribution": {
 			"airlock.connect": "Connect to Airlock",
 			"airlock.startRepo": "Start Airlock Container"
+		},
+		"vs/workbench/contrib/aiSettings/browser/autorunSettingsValues": {
+			"adminWorkspaceTrustNotice": "Your team admin requires Workspace Trust, so it stays on."
 		},
 		"vs/workbench/contrib/aiSettings/browser/react/indexing-config.react": {
 			"indexingGrepRequiresReloadMessage": "Changing Instant Grep requires reloading the window.",
@@ -8873,6 +8881,7 @@
 			"composerTranscript.openFileFailed": "Unable to open {0}"
 		},
 		"vs/workbench/contrib/composer/browser/transcript/transcriptLinkAddToChat": {
+			"glass.project.taskChip.fallbackName": "Task",
 			"glass.addToChat.ignoredFile": "{0} ignores {1}, so it cannot be added to chat."
 		},
 		"vs/workbench/contrib/composer/browser/utils/agentTurnOutcome": {
@@ -8955,6 +8964,9 @@
 			"chatOpenContainer": "Open Containing Folder",
 			"chatFileAddToChat": "Add to Chat",
 			"copyPath": "Copy Path"
+		},
+		"vs/workbench/contrib/cursorAiMarkdown/browser/react/ComposerMarkdownLinkContent.react": {
+			"glass.project.taskLink.fallbackName": "Task"
 		},
 		"vs/workbench/contrib/cursorBlame/browser/cursorBlame.contribution": {
 			"cursorBlame.openFileBlameTitle": "Open File Blame",
@@ -9068,6 +9080,9 @@
 		},
 		"vs/workbench/contrib/customizeEditor/browser/skillPublishEditorTitle": {
 			"skillPublishMenu": "Skill Publishing"
+		},
+		"vs/workbench/contrib/customizeEditor/browser/useCustomizePluginSignIn.react": {
+			"customizeEditor.connectFailed": "Couldn't connect {0}."
 		},
 		"vs/workbench/contrib/debug/browser/baseDebugView": {
 			"debug.lazyButton.tooltip": "Click to expand"
@@ -10030,9 +10045,6 @@
 			"noUpdatesAvailable": "All extensions are up to date.",
 			"installFromVSIX": "Install from VSIX",
 			"installButton": "&&Install",
-			"vsixInstallBlockedByUserLabel": "Turned off in your settings",
-			"installFromVsixBlocked": "Install from VSIX... ({0})",
-			"installVsixBlocked": "Install Extension VSIX ({0})",
 			"installVSIX": "Install Extension VSIX",
 			"InstallVSIXs.successReload": "Completed installing extensions. Please reload Visual Studio Code to enable them.",
 			"InstallVSIXAction.successReload": "Completed installing extension. Please reload Visual Studio Code to enable it.",
@@ -10309,22 +10321,6 @@
 			"extensions.gallery.serviceUrl": "Configure the Marketplace service URL to connect to",
 			"autoRestart": "If activated, extensions will automatically restart following an update if the window is not in focus. There can be a data loss if you have open Notebooks or Custom Editors.",
 			"extensions.gallery.useUnpkgResourceApi": "When enabled, extensions to update are fetched from Unpkg service.",
-			"extensions.allowed": "Specify a list of extensions that are allowed to use. This helps maintain a secure and consistent development environment by restricting the use of unauthorized extensions. For more information on how to configure this setting, please visit the [Configure Allowed Extensions](https://code.visualstudio.com/docs/setup/enterprise#_configure-allowed-extensions) section.",
-			"extensions.allowed.none": "No extensions are allowed.",
-			"extensions.allowed.all": "All extensions are allowed.",
-			"extensions.allowed.policy": "Specify a list of extensions that are allowed to use. This helps maintain a secure and consistent development environment by restricting the use of unauthorized extensions. More information: https://code.visualstudio.com/docs/setup/enterprise#_configure-allowed-extensions",
-			"extensions.allow.description": "Allow or disallow the extension.",
-			"extensions.allowed.enable.desc": "Extension is allowed.",
-			"extensions.allowed.disable.desc": "Extension is not allowed.",
-			"extensions.allowed.disable.stable.desc": "Allow only stable versions of the extension.",
-			"extensions.allow.version.description": "Allow or disallow specific versions of the extension. To specifcy a platform specific version, use the format `platform@1.2.3`, e.g. `win32-x64@1.2.3`. Supported platforms are `win32-x64`, `win32-arm64`, `linux-x64`, `linux-arm64`, `linux-armhf`, `alpine-x64`, `alpine-arm64`, `darwin-x64`, `darwin-arm64`",
-			"extension.publisher.allow.description": "Allow or disallow all extensions from the publisher.",
-			"extensions.publisher.allowed.enable.desc": "All extensions from the publisher are allowed.",
-			"extensions.publisher.allowed.disable.desc": "All extensions from the publisher are not allowed.",
-			"extensions.publisher.allowed.disable.stable.desc": "Allow only stable versions of the extensions from the publisher.",
-			"extensions.allow.all.description": "Allow or disallow all extensions.",
-			"extensions.allow.all.enable": "Allow all extensions.",
-			"extensions.allow.all.disable": "Disallow all extensions.",
 			"notFound": "Extension '{0}' not found.",
 			"workbench.extensions.installExtension.description": "Install the given extension",
 			"workbench.extensions.installExtension.arg.decription": "Extension id or VSIX resource uri",
@@ -10485,7 +10481,7 @@
 			"confirmDisableAutoUpdate": "Do you want to disable auto update for all extensions?",
 			"confirmEnableDisableAutoUpdateDetail": "This will reset any auto update settings you have set for individual extensions.",
 			"updatingExtensions": "Updating Extensions Auto Update State",
-			"disallowed extensions by policy": "Some extensions are disabled because they are not allowed by your system administrator.",
+			"disallowed extensions by admin": "Some extensions are disabled because they are not in the allowed list.",
 			"disallowed extensions": "Some extensions are disabled because they are configured not to be allowed.",
 			"incompatibleExtensions": "Some extensions are disabled due to version incompatibility. Review and update them.",
 			"invalidExtensions": "Invalid extensions detected. Review them.",
@@ -10557,9 +10553,6 @@
 		"vs/workbench/contrib/extensions/browser/showRuntimeExtensionsAction": {
 			"showRuntimeExtensions": "Show Running Extensions"
 		},
-		"vs/workbench/contrib/extensions/browser/webRecommendations": {
-			"reason": "This extension is recommended for {0} for the Web"
-		},
 		"vs/workbench/contrib/extensions/browser/workspaceRecommendations": {
 			"workspaceRecommendation": "This extension is recommended by users of the current workspace."
 		},
@@ -10601,6 +10594,9 @@
 			"debugExtensionHost.launch.name": "Attach Extension Host",
 			"openDevToolsForExtensionHost": "Open Developer Tools for Extension Host",
 			"openDevToolsForCursorAlwaysLocal": "Open Developer Tools for Cursor Always Local Extension Host"
+		},
+		"vs/workbench/contrib/extensions/electron-sandbox/extensionHostInspectorRelaunch": {
+			"extensionHostInspectorUnavailable": "Release builds of {0} don't allow debugger switches. Debugging or profiling an extension host needs a restart with --inspect-extensions, so it works only in development builds."
 		},
 		"vs/workbench/contrib/extensions/electron-sandbox/extensionMonitor.contribution": {
 			"miOpenExtensionMonitorer": "Open &&Extension Monitor",
@@ -10779,7 +10775,6 @@
 			"copyFile": "Copy",
 			"pasteFile": "Paste",
 			"download": "Download...",
-			"upload": "Upload...",
 			"deleteButtonLabelRecycleBin": "&&Move to Recycle Bin",
 			"deleteButtonLabelTrash": "&&Move to Trash",
 			"deleteButtonLabel": "&&Delete",
@@ -10888,11 +10883,6 @@
 			"newUntitledFile": "New Untitled Text File"
 		},
 		"vs/workbench/contrib/files/browser/fileImportExport": {
-			"uploadingFiles": "Uploading",
-			"overwrite": "Overwrite {0}",
-			"overwriting": "Overwriting {0}",
-			"uploadProgressSmallMany": "{0} of {1} files ({2}/s)",
-			"uploadProgressLarge": "{0} ({1} of {2}, {3}/s)",
 			"copyingFiles": "Copying...",
 			"copyFolders": "&&Copy Folders",
 			"copyFolder": "&&Copy Folder",
@@ -10909,8 +10899,6 @@
 			"copyingFile": "Copying {0}",
 			"copyingnFile": "Copying {0} resources",
 			"downloadingFiles": "Downloading",
-			"downloadProgressSmallMany": "{0} of {1} files ({2}/s)",
-			"downloadProgressLarge": "{0} ({1} of {2}, {3}/s)",
 			"downloadButton": "Download",
 			"chooseWhereToDownload": "Choose Where to Download",
 			"downloadBulkEdit": "Download {0}",
@@ -11281,6 +11269,9 @@
 			"table.column.resizeValue.invalidType": "Please enter an integer.",
 			"table.column.resizeValue.invalidRange": "Please enter a number greater than 0 and less than or equal to 100."
 		},
+		"vs/workbench/contrib/llmGatewayStatus/browser/llmGatewayStatusBar.contribution": {
+			"llmGateway.showStatus": "LLM Gateway: Show Status"
+		},
 		"vs/workbench/contrib/localHistory/browser/localHistory": {
 			"localHistoryIcon": "Icon for a local history entry in the timeline view.",
 			"localHistoryRestore": "Icon for restoring contents of a local history entry."
@@ -11503,17 +11494,8 @@
 			"problems.view.focus.label": "Focus Problems (Errors, Warnings, Infos)",
 			"markers.panel.title.problems": "Problems"
 		},
-		"vs/workbench/contrib/mcp/common/discovery/nativeMcpDiscoveryAbstract": {
-			"onRemoteLabel": " on {0}"
-		},
 		"vs/workbench/contrib/mcp/common/mcpConfigPathsService": {
 			"mcp.configuration.userLocalValue": "Global in {0}"
-		},
-		"vs/workbench/contrib/mcp/common/mcpConfiguration": {
-			"mcp.discovery.source.claude-desktop": "Claude Desktop",
-			"mcp.discovery.source.windsurf": "Windsurf",
-			"mcp.discovery.source.cursor-global": "{0} (Global)",
-			"mcp.discovery.source.cursor-workspace": "{0} (Workspace)"
 		},
 		"vs/workbench/contrib/mcp/common/mcpRegistry": {
 			"trustTitleWithOrigin": "Trust MCP servers from {0}?",
@@ -11901,9 +11883,6 @@
 			"toggleCodeCells": "Code Cells",
 			"toggleCodeCellSymbols": "Code Cell Symbols"
 		},
-		"vs/workbench/contrib/notebook/browser/contrib/profile/notebookProfile": {
-			"setProfileTitle": "Set Profile"
-		},
 		"vs/workbench/contrib/notebook/browser/contrib/saveParticipants/saveParticipants": {
 			"notebookFormatSave.formatting": "Formatting",
 			"formatNotebook": "Format Notebook",
@@ -12066,10 +12045,8 @@
 			"ignoreTrimWhitespace.label": "Show Leading/Trailing Whitespace Differences",
 			"notebook.diff.action.previous.title": "Show Previous Change",
 			"notebook.diff.action.next.title": "Show Next Change",
-			"notebook.diff.inline.toggle.title": "Toggle Inline View",
 			"notebook.diff.ignoreMetadata": "Hide Metadata Differences",
 			"notebook.diff.ignoreOutputs": "Hide Outputs Differences",
-			"notebook.diff.toggleInline": "Enable the command to toggle the experimental notebook inline diff editor.",
 			"notebook.diff.openFile": "Open File",
 			"notebook.diff.cell.toggleCollapseUnchangedRegions": "Toggle Collapse Unchanged Regions",
 			"notebook.diff.switchToText": "Open Text Diff Editor",
@@ -12289,11 +12266,6 @@
 		},
 		"vs/workbench/contrib/notebook/browser/services/notebookKernelHistoryServiceImpl": {
 			"workbench.notebook.clearNotebookKernelsMRUCache": "Clear Notebook Kernels MRU Cache"
-		},
-		"vs/workbench/contrib/notebook/browser/services/notebookKeymapServiceImpl": {
-			"disableOtherKeymapsConfirmation": "Disable other keymaps ({0}) to avoid conflicts between keybindings?",
-			"yes": "Yes",
-			"no": "No"
 		},
 		"vs/workbench/contrib/notebook/browser/services/notebookLoggingServiceImpl": {
 			"renderChannelName": "Notebook"
@@ -12985,10 +12957,6 @@
 			"remote.close": "Close Remote Connection",
 			"remote.install": "Install Remote Development Extensions"
 		},
-		"vs/workbench/contrib/remote/browser/tunnelFactory": {
-			"tunnelPrivacy.private": "Private",
-			"tunnelPrivacy.public": "Public"
-		},
 		"vs/workbench/contrib/remote/browser/tunnelView": {
 			"remote.tunnelsView.addPort": "Add Port",
 			"tunnelPrivacy.private": "Private",
@@ -13109,51 +13077,6 @@
 			"windowsWslPathWarning.ok": "&&OK",
 			"windowsWslPathWarning.extensionInstalled.message": "Opening a WSL folder without using the WSL extension is not recommended",
 			"windowsWslPathWarning.extensionInstalled.detail": "The folder you opened ('{0}') is located in the Windows Subsystem for Linux filesystem. Opening WSL folders directly from Windows can be significantly slower and some features may not work correctly.\n\nYou have the WSL extension installed. For best results, use the command 'WSL: Connect to WSL' or open this folder from within WSL using '{1} .' in the WSL terminal."
-		},
-		"vs/workbench/contrib/remoteTunnel/electron-sandbox/remoteTunnel.contribution": {
-			"remoteTunnel.actions.turnOn": "Turn on Remote Tunnel Access...",
-			"remoteTunnel.actions.turnOff": "Turn off Remote Tunnel Access...",
-			"remoteTunnel.actions.showLog": "Show Remote Tunnel Service Log",
-			"remoteTunnel.actions.configure": "Configure Tunnel Name...",
-			"remoteTunnel.actions.copyToClipboard": "Copy Browser URI to Clipboard",
-			"remoteTunnel.actions.learnMore": "Get Started with Tunnels",
-			"recommend.remoteExtension": "Tunnel '{0}' is avaiable for remote access. The {1} extension can be used to connect to it.",
-			"action.showExtension": "Show Extension",
-			"action.doNotShowAgain": "Do not show again",
-			"initialize.progress.titleLabel": "Looking for remote tunnel",
-			"startTunnel.progress.titleLabel": "Starting remote tunnel",
-			"remoteTunnel.serviceInstallFailedLinked": "Installation as a service failed, and we fell back to running the tunnel for this session. See the {0} for details.",
-			"remoteTunnel.errorLogLink": "error log",
-			"accountPreference.placeholder": "Sign in to an account to enable remote access",
-			"signed in": "Signed In",
-			"others": "Others",
-			"sign in using account": "Sign in with {0}",
-			"tunnel.preview": "Remote Tunnels is currently in preview. Please report any problems using the \"Help: Report Issue\" command.",
-			"enable": "&&Enable",
-			"tunnel.enable.placeholder": "Select how you want to enable access",
-			"tunnel.enable.session": "Turn on for this session",
-			"tunnel.enable.session.description": "Run whenever {0} is open",
-			"tunnel.enable.service": "Install as a service",
-			"tunnel.enable.service.description": "Run whenever you're logged in",
-			"progress.turnOn.finalLinked": "You can now access this machine anywhere via the secure tunnel {0}. To connect via a different machine, use the generated {1} link or use the {2} extension in the desktop or web. You can {3} or {4} this access via the VS Code Accounts menu.",
-			"progress.turnOn.configureLink": "configure",
-			"progress.turnOn.turnOffLink": "turn off",
-			"action.copyToClipboard": "Copy Browser Link to Clipboard",
-			"progress.turnOn.failed": "Unable to turn on the remote tunnel access. Check the Remote Tunnel Service log for details.",
-			"remoteTunnel.actions.manage.on.v2": "Remote Tunnel Access is On",
-			"remoteTunnel.actions.manage.connecting": "Remote Tunnel Access is Connecting",
-			"remoteTunnel.turnOffAttached.confirm": "Do you want to turn off Remote Tunnel Access? This will also stop the service that was started externally.",
-			"remoteTunnel.turnOff.confirm": "Do you want to turn off Remote Tunnel Access?",
-			"manage.placeholder": "Select a command to invoke",
-			"manage.title.attached": "Remote Tunnel Access enabled for {0} (launched externally)",
-			"manage.title.orunning": "Remote Tunnel Access enabled for {0}",
-			"manage.title.off": "Remote Tunnel Access not enabled",
-			"manage.showLog": "Show Log",
-			"manage.tunnelName": "Change Tunnel Name",
-			"remoteTunnelAccess.machineName": "The name under which the remote tunnel access is registered. If not set, the host name is used.",
-			"remoteTunnelAccess.machineNameRegex": "The name must only consist of letters, numbers, underscore and dash. It must not start with a dash.",
-			"remoteTunnelAccess.preventSleep": "Prevent this computer from sleeping when remote tunnel access is turned on.",
-			"remoteTunnel.category": "Remote Tunnels"
 		},
 		"vs/workbench/contrib/replNotebook/browser/repl.contribution": {
 			"repl.focusLastReplOutput": "Focus Most Recent REPL Execution",
@@ -13676,8 +13599,6 @@
 			"search.mode.newEditor": "Search in a new search editor.",
 			"useRipgrep": "This setting is deprecated and now falls back on \"search.usePCRE2\".",
 			"useRipgrepDeprecated": "Deprecated. Consider \"search.usePCRE2\" for advanced regex feature support.",
-			"maintainFileSearchCacheDeprecated": "The search cache is kept in the extension host which never shuts down, so this setting is no longer needed.",
-			"search.maintainFileSearchCache": "When enabled, the searchService process will be kept alive instead of being shut down after an hour of inactivity. This will keep the file search cache in memory.",
 			"useIgnoreFiles": "Controls whether to use `.gitignore` and `.ignore` files when searching for files.",
 			"useGlobalIgnoreFiles": "Controls whether to use your global gitignore file (for example, from `$HOME/.config/git/ignore`) when searching for files. Requires {0} to be enabled.",
 			"useParentIgnoreFiles": "Controls whether to use `.gitignore` and `.ignore` files in parent directories when searching for files. Requires {0} to be enabled.",
@@ -13779,19 +13700,6 @@
 			"oneResult": "1 result",
 			"noResults": "No Results",
 			"searchMaxResultsWarning": "The result set only contains a subset of all matches. Be more specific in your search to narrow down the results."
-		},
-		"vs/workbench/contrib/share/browser/share.contribution": {
-			"generating link": "Generating link...",
-			"shareTextSuccess": "Copied text to clipboard!",
-			"shareSuccess": "Copied link to clipboard!",
-			"close": "Close",
-			"open link": "Open Link",
-			"experimental.share.enabled": "Controls whether the experimental Share command is enabled.",
-			"share": "Share..."
-		},
-		"vs/workbench/contrib/share/browser/shareService": {
-			"shareProviderCount": "The number of available share providers",
-			"type to filter": "Choose how to share {0}"
 		},
 		"vs/workbench/contrib/snippets/browser/commands/abstractSnippetsActions": {
 			"snippets": "Snippets"
@@ -14009,6 +13917,9 @@
 			"ConfigureTaskRunnerAction.label": "Configure Task"
 		},
 		"vs/workbench/contrib/tasks/browser/runAutomaticTasks": {
+			"task.allowAutomaticTasks.on": "Always",
+			"task.allowAutomaticTasks.off": "Never",
+			"task.allowAutomaticTasks": "Enable automatic tasks - note that tasks won't run in an untrusted workspace. Only user settings apply: workspace and folder settings can't change this.",
 			"workbench.action.tasks.manageAutomaticRunning": "Manage Automatic Tasks",
 			"workbench.action.tasks.allowAutomaticTasks": "Allow Automatic Tasks",
 			"workbench.action.tasks.disallowAutomaticTasks": "Disallow Automatic Tasks"
@@ -14040,9 +13951,6 @@
 			"task.quickOpen.detail": "Controls whether to show the task detail for tasks that have a detail in task quick picks, such as Run Task.",
 			"task.quickOpen.skip": "Controls whether the task quick pick is skipped when there is only one task to pick from.",
 			"task.quickOpen.showAll": "Causes the Tasks: Run Task command to use the slower \"show all\" behavior instead of the faster two level picker where tasks are grouped by provider.",
-			"task.allowAutomaticTasks.on": "Always",
-			"task.allowAutomaticTasks.off": "Never",
-			"task.allowAutomaticTasks": "Enable automatic tasks - note that tasks won't run in an untrusted workspace.",
 			"task.reconnection": "On window reload, reconnect to tasks that have problem matchers.",
 			"task.saveBeforeRun": "Save all dirty editors before running a task.",
 			"task.saveBeforeRun.always": "Always saves all editors before running.",
@@ -14394,7 +14302,6 @@
 			"workbench.action.terminal.renameWithArg.noName": "No name argument provided",
 			"workbench.action.terminal.join.insufficientTerminals": "Insufficient terminals for the join action",
 			"workbench.action.terminal.join.onlySplits": "All terminals are joined already",
-			"workbench.action.terminal.addTooltip": "Add Tooltip",
 			"emptyTerminalNameInfo": "Providing no name will reset it to the default value",
 			"workbench.action.terminal.newWithProfile.profileName": "The name of the profile to create",
 			"newWithProfile.location": "Where to create the terminal",
@@ -14757,12 +14664,11 @@
 			"terminal.integrated.environmentChangesIndicator.warnonly": "Only show the warning indicator when a terminal's environment is 'stale', not the information indicator that shows a terminal has had its environment modified by an extension.",
 			"terminal.integrated.environmentChangesRelaunch": "Whether to relaunch terminals automatically if extensions want to contribute to their environment and have not been interacted with yet.",
 			"terminal.integrated.showExitAlert": "Controls whether to show the alert \"The terminal process terminated with exit code\" when exit code is non-zero.",
-			"terminal.integrated.windowsUseConptyDll": "Whether to use the experimental conpty.dll (v1.22.250204002) shipped with VS Code, instead of the one bundled with Windows.",
+			"terminal.integrated.windowsUseConptyDll": "Whether to use the experimental conpty.dll (v1.25.260303002) shipped with VS Code, instead of the one bundled with Windows. Ignored on Windows build < 18309: those builds always use the bundled DLL, regardless of this setting and the `cursor_conpty_dll_enabled` feature flag. On Windows 18309+, the default follows that flag (currently false); an explicit user value always wins.",
 			"terminal.integrated.splitCwd": "Controls the working directory a split terminal starts with.",
 			"terminal.integrated.splitCwd.workspaceRoot": "A new split terminal will use the workspace root as the working directory. In a multi-root workspace a choice for which root folder to use is offered.",
 			"terminal.integrated.splitCwd.initial": "A new split terminal will use the working directory that the parent terminal started with.",
 			"terminal.integrated.splitCwd.inherited": "On macOS and Linux, a new split terminal will use the working directory of the parent terminal. On Windows, this behaves the same as initial.",
-			"terminal.integrated.windowsEnableConpty": "Whether to use ConPTY for Windows terminal process communication (requires Windows 10 build number 18309+). Winpty will be used if this is false.",
 			"terminal.integrated.wordSeparators": "A string containing all characters to be considered word separators when double-clicking to select word and in the fallback 'word' link detection. Since this is used for link detection, including characters such as `:` that are used when detecting links will cause the line and column part of links like `file:10:5` to be ignored.",
 			"terminal.integrated.enableFileLinks": "Whether to enable file links in terminals. Links can be slow when working on a network drive in particular because each file link is verified against the file system. Changing this will take effect only in new terminals.",
 			"enableFileLinks.off": "Always off.",
@@ -15111,7 +15017,6 @@
 			"stickyScroll.ignoredCommands": "A list of commands that should not trigger sticky scroll. When a command from this list is detected, the sticky scroll overlay will be hidden."
 		},
 		"vs/workbench/contrib/terminalContrib/suggest/browser/terminal.suggest.contribution": {
-			"workbench.action.terminal.configureSuggestSettings": "Configure",
 			"workbench.action.terminal.requestCompletions": "Request Completions",
 			"workbench.action.terminal.resetSuggestWidgetSize": "Reset Suggest Widget Size",
 			"workbench.action.terminal.selectPrevSuggestion": "Select the Previous Suggestion",
@@ -15129,6 +15034,8 @@
 		"vs/workbench/contrib/terminalContrib/suggest/browser/terminalSuggestAddon": {
 			"file": "File",
 			"folder": "Folder",
+			"symbolicLinkFile": "Symbolic Link File",
+			"symbolicLinkFolder": "Symbolic Link Folder",
 			"method": "Method",
 			"alias": "Alias",
 			"argument": "Argument",
@@ -15137,6 +15044,18 @@
 			"flag": "Flag",
 			"inlineSuggestion": "Inline Suggestion",
 			"inlineSuggestionAlwaysOnTop": "Inline Suggestion"
+		},
+		"vs/workbench/contrib/terminalContrib/suggest/browser/terminalSuggestStatusBar": {
+			"workbench.action.terminal.changeSelectionMode.never": "Selection Mode: None",
+			"workbench.action.terminal.changeSelectionMode.never.tooltip": "Do not select the top suggestion until down is pressed, at which point Tab or Enter will accept the suggestion. Activate to change.",
+			"workbench.action.terminal.changeSelectionMode.partial": "Selection Mode: Partial (Tab)",
+			"workbench.action.terminal.changeSelectionMode.partial.tooltip": "Partially select the top suggestion, Tab will accept a suggestion when visible. Activate to change.",
+			"workbench.action.terminal.changeSelectionMode.always": "Selection Mode: Always (Tab or Enter)",
+			"workbench.action.terminal.changeSelectionMode.always.tooltip": "Always select the top suggestion, Tab or Enter will accept a suggestion when visible. Activate to change.",
+			"workbench.action.terminal.doNotShowSuggestOnType": "Don't show IntelliSense unless triggered explicitly. This disables the quick suggestions and suggest on trigger characters settings.",
+			"workbench.action.terminal.showSuggestOnType": "Show IntelliSense while typing. This enables the quick suggestions for commands and arguments, and suggest on trigger characters settings.",
+			"workbench.action.terminal.learnMore": "Learn More",
+			"workbench.action.terminal.configureSuggestSettings": "Configure"
 		},
 		"vs/workbench/contrib/terminalContrib/suggest/browser/terminalSymbolIcons": {
 			"terminalSymbolIcon.flagForeground": "The foreground color for an flag icon. These icons will appear in the terminal suggest widget.",
@@ -15148,6 +15067,8 @@
 			"terminalSymbolIcon.inlineSuggestionForeground": "The foreground color for an inline suggestion icon. These icons will appear in the terminal suggest widget.",
 			"terminalSymbolIcon.fileForeground": "The foreground color for a file icon. These icons will appear in the terminal suggest widget.",
 			"terminalSymbolIcon.folderForeground": "The foreground color for a folder icon. These icons will appear in the terminal suggest widget.",
+			"terminalSymbolIcon.symbolicLinkFileForeground": "The foreground color for a symbolic link file icon. These icons will appear in the terminal suggest widget.",
+			"terminalSymbolIcon.symbolicLinkFolderForeground": "The foreground color for a symbolic link folder icon. These icons will appear in the terminal suggest widget.",
 			"terminalSymbolFlagIcon": "Icon for flags in the terminal suggest widget.",
 			"terminalSymbolAliasIcon": "Icon for aliases in the terminal suggest widget.",
 			"terminalSymbolOptionValue": "Icon for enum members in the terminal suggest widget.",
@@ -15156,7 +15077,9 @@
 			"terminalSymbolOptionIcon": "Icon for options in the terminal suggest widget.",
 			"terminalSymbolInlineSuggestionIcon": "Icon for inline suggestions in the terminal suggest widget.",
 			"terminalSymbolFileIcon": "Icon for files in the terminal suggest widget.",
-			"terminalSymbolFolderIcon": "Icon for folders in the terminal suggest widget."
+			"terminalSymbolFolderIcon": "Icon for folders in the terminal suggest widget.",
+			"terminalSymbolSymbolicLinkFileIcon": "Icon for symbolic link files in the terminal suggest widget.",
+			"terminalSymbolSymbolicLinkFolderIcon": "Icon for symbolic link folders in the terminal suggest widget."
 		},
 		"vs/workbench/contrib/terminalContrib/suggest/common/terminalSuggestConfiguration": {
 			"suggest.enabled": "Enables terminal intellisense suggestions (preview) for supported shells ({0}) when {1} is set to {2}.",
@@ -15167,11 +15090,14 @@
 			"suggest.quickSuggestions.unknown": "Enable quick suggestions when it's unclear what the best suggestion is, if this is on files and folders will be suggested as a fallback.",
 			"suggest.suggestOnTriggerCharacters": "Controls whether suggestions should automatically show up when typing trigger characters.",
 			"suggest.runOnEnter": "Controls whether suggestions should run immediately when `Enter` (not `Tab`) is used to accept the result.",
-			"runOnEnter.ignore": "Ignore suggestions and send the enter directly to the shell without completing. This is used as the default value so the suggest widget is as unobtrusive as possible.",
 			"runOnEnter.never": "Never run on `Enter`.",
 			"runOnEnter.exactMatch": "Run on `Enter` when the suggestion is typed in its entirety.",
 			"runOnEnter.exactMatchIgnoreExtension": "Run on `Enter` when the suggestion is typed in its entirety or when a file is typed without its extension included.",
 			"runOnEnter.always": "Always run on `Enter`.",
+			"terminal.integrated.selectionMode": "Controls how suggestion selection works in the integrated terminal.",
+			"terminal.integrated.selectionMode.partial": "Partially select a suggestion when automatically triggering IntelliSense. `Tab` can be used to accept the first suggestion, only after navigating the suggestions via `Down` will `Enter` also accept the active suggestion.",
+			"terminal.integrated.selectionMode.always": "Always select a suggestion when automatically triggering IntelliSense. `Enter` or `Tab` can be used to accept the first suggestion.",
+			"terminal.integrated.selectionMode.never": "Never select a suggestion when automatically triggering IntelliSense. The list must be navigated via `Down` before `Enter` or `Tab` can be used to accept the active suggestion.",
 			"terminalWindowsExecutableSuggestionSetting": "A set of windows command executable extensions that will be included as suggestions in the terminal.\n\nMany executables are included by default, listed below:\n\n{0}.\n\nTo exclude an extension, set it to `false`\n\n. To include one not in the list, add it and set it to `true`.",
 			"suggest.showStatusBar": "Controls whether the terminal suggestions status bar should be shown.",
 			"suggest.cdPath": "Controls whether to enable $CDPATH support which exposes children of the folders in the $CDPATH variable regardless of the current working directory. $CDPATH is expected to be semi colon-separated on Windows and colon-separated on other platforms.",
@@ -15182,7 +15108,11 @@
 			"suggest.inlineSuggestion.off": "Disable the feature.",
 			"suggest.inlineSuggestion.alwaysOnTopExceptExactMatch": "Enable the feature and sort the inline suggestion without forcing it to be on top. This means that exact matches will be will be above the inline suggestion.",
 			"suggest.inlineSuggestion.alwaysOnTop": "Enable the feature and always put the inline suggestion on top.",
-			"suggest.upArrowNavigatesHistory": "Determines whether the up arrow key navigates the command history when focus is on the first suggestion and navigation has not yet occurred. When set to false, the up arrow will move focus to the last suggestion instead."
+			"suggest.upArrowNavigatesHistory": "Determines whether the up arrow key navigates the command history when focus is on the first suggestion and navigation has not yet occurred. When set to false, the up arrow will move focus to the last suggestion instead.",
+			"suggest.provider.pwsh.description": "Enable or disable the PowerShell script-based provider. This enables PowerShell-specific argument completion.",
+			"suggest.provider.pwsh.deprecation": "This is deprecated as it has performance problems, the upcoming LSP provider will supersede this.",
+			"suggest.provider.description": "Whether to enable this provider.",
+			"terminalSuggestProvidersConfigurationTitle": "Terminal Suggest Providers"
 		},
 		"vs/workbench/contrib/terminalContrib/wslRecommendation/browser/terminal.wslRecommendation.contribution": {
 			"useWslExtension.title": "The '{0}' extension is recommended for opening a terminal in WSL.",
@@ -15733,29 +15663,8 @@
 			"toggleWatchForCrashes": "Toggle Watch for Crashes",
 			"forceRendererOOM": "Force Renderer OOM Crash"
 		},
-		"vs/workbench/contrib/typeHierarchy/browser/typeHierarchy.contribution": {
-			"editorHasTypeHierarchyProvider": "Whether a type hierarchy provider is available",
-			"typeHierarchyVisible": "Whether type hierarchy peek is currently showing",
-			"typeHierarchyDirection": "whether type hierarchy shows super types or subtypes",
-			"no.item": "No results",
-			"error": "Failed to show type hierarchy",
-			"close": "Close",
-			"title": "Peek Type Hierarchy",
-			"title.supertypes": "Show Supertypes",
-			"title.subtypes": "Show Subtypes",
-			"title.refocusTypeHierarchy": "Refocus Type Hierarchy"
-		},
-		"vs/workbench/contrib/typeHierarchy/browser/typeHierarchyPeek": {
-			"supertypes": "Supertypes of '{0}'",
-			"subtypes": "Subtypes of '{0}'",
-			"title.loading": "Loading...",
-			"empt.supertypes": "No supertypes of '{0}'",
-			"empt.subtypes": "No subtypes of '{0}'"
-		},
-		"vs/workbench/contrib/typeHierarchy/browser/typeHierarchyTree": {
-			"tree.aria": "Type Hierarchy",
-			"supertypes": "supertypes of {0}",
-			"subtypes": "subtypes of {0}"
+		"vs/workbench/contrib/typeHierarchy/common/typeHierarchy": {
+			"editorHasTypeHierarchyProvider": "Whether a type hierarchy provider is available"
 		},
 		"vs/workbench/contrib/ui/browser/aiInput/plugins/mentions/MentionNode": {
 			"mentionChip.removeMention": "Remove mention"
@@ -15810,6 +15719,9 @@
 		"vs/workbench/contrib/update/browser/updateClientOrOpenUrl": {
 			"updateClientFailed": "Couldn't update {0} automatically.",
 			"updateClientDownload": "Download"
+		},
+		"vs/workbench/contrib/url/browser/gitCloneLinkConfirmation": {
+			"refusedCloneLink": "This clone link couldn't be shown safely, so nothing was cloned."
 		},
 		"vs/workbench/contrib/url/browser/trustedDomains": {
 			"trustedDomain.trustDomain": "Trust {0}",
@@ -16035,9 +15947,6 @@
 			"videoShowing": "Video showing {0}",
 			"allDone": "Mark Done",
 			"nextOne": "Next Section",
-			"privacy statement": "privacy statement",
-			"optOut": "opt out",
-			"footer": "{0} collects usage data. Read our {1} and learn how to {2}.",
 			"welcome": "Welcome"
 		},
 		"vs/workbench/contrib/welcomeGettingStarted/browser/gettingStartedAccessibleView": {
@@ -16442,8 +16351,6 @@
 			"restart": "Restart",
 			"configure": "Configure",
 			"learnMore": "Learn More",
-			"keychainWriteError": "Writing login information to the keychain failed with error '{0}'.",
-			"troubleshooting": "Troubleshooting Guide",
 			"runningTranslated": "You are running an emulated version of {0}. For better performance download the native arm64 version of {0} build for your machine.",
 			"downloadArmBuild": "Download",
 			"showArgvParseWarning": "The runtime arguments file 'argv.json' contains errors. Please correct them and restart.",
@@ -16629,9 +16536,6 @@
 		"vs/workbench/services/ai/common/backendUrl": {
 			"isLocalBackend": "Whether the client is pointed at a backend running on this machine"
 		},
-		"vs/workbench/services/assignment/common/assignmentService": {
-			"workbench.enableExperiments": "Fetches experiments to run from a Microsoft online service."
-		},
 		"vs/workbench/services/authentication/browser/authenticationExtensionsService": {
 			"sign in": "Sign in requested",
 			"confirmAuthenticationAccess": "The extension '{0}' wants to access the {1} account '{2}'.",
@@ -16782,7 +16686,9 @@
 			"cursor.deployment.backendUrl": "Cursor Orbit only: https origin of the API of the deployment Cursor Orbit connects to (set via device management). Required.",
 			"cursor.deployment.websiteUrl": "Cursor Orbit only: https origin of that deployment's website, where users sign in (set via device management). Required.",
 			"cursorOrbitAirlockConfigurationTitle": "Orbit Airlock",
-			"cursor.airlock.required": "Cursor Orbit only: whether local agents run only in the Airlock (set via device management). When unset or false, local agents run on this computer and in the remote workspaces AgentRemoteWorkspaceAuthorities allows. A window reads it when it opens, so reload after a change."
+			"cursor.airlock.required": "Cursor Orbit only: whether local agents run only in the Airlock (set via device management). When unset or false, local agents run on this computer and in the remote workspaces AgentRemoteWorkspaceAuthorities allows. A window reads it when it opens, so reload after a change.",
+			"cursorOrbitAgentsWindowConfigurationTitle": "Orbit Agents Window",
+			"cursor.orbit.moltenAgentsWindow": "Cursor Orbit only: whether the Agents Window may open Molten (set via device management). Molten opens only for accounts the deployment also turns it on for. When unset or false, the Agents Window is the built-in one."
 		},
 		"vs/workbench/services/customize/browser/projectPrimitiveCreation": {
 			"newCommandName": "Enter Command Name",
@@ -17183,7 +17089,6 @@
 			"vscode.extension.activationEvents.onStartupFinished": "An activation event emitted after the start-up finished (after all `*` activated extensions have finished activating).",
 			"vscode.extension.activationEvents.onTaskType": "An activation event emitted whenever tasks of a certain type need to be listed or resolved.",
 			"vscode.extension.activationEvents.onFileSystem": "An activation event emitted whenever a file or folder is accessed with the given scheme.",
-			"vscode.extension.activationEvents.onEditSession": "An activation event emitted whenever an edit session is accessed with the given scheme.",
 			"vscode.extension.activationEvents.onSearch": "An activation event emitted whenever a search is started in the folder with the given scheme.",
 			"vscode.extension.activationEvents.onView": "An activation event emitted whenever the specified view is expanded.",
 			"vscode.extension.activationEvents.onUri": "An activation event emitted whenever a system-wide Uri directed towards this extension is open.",
@@ -17540,6 +17445,8 @@
 		"vs/workbench/services/suggest/browser/simpleSuggestWidget": {
 			"simpleSuggestWidgetHasFocusedSuggestion": "Whether any simple suggestion is focused",
 			"simpleSuggestWidgetHasNavigated": "Whether the simple suggestion widget has been navigated downwards",
+			"simpleSuggestWidgetFirstSuggestionFocused": "Whether the first simple suggestion is focused",
+			"simpleSuggestWidgetExplicitlyInvoked": "Whether the simple suggestion widget was explicitly invoked",
 			"suggestWidget.loading": "Loading...",
 			"suggestWidget.noSuggestions": "No suggestions.",
 			"suggest": "Suggest",
