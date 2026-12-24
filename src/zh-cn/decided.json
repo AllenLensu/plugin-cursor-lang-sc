@@ -37,9 +37,6 @@
 	"vs/workbench/contrib/scm/browser/scmHistoryViewPane": {
 		"scmGraphViewOutdated": "请使用刷新操作（$(refresh)）刷新图形。"
 	},
-	"vs/workbench/contrib/share/browser/share.contribution": {
-		"experimental.share.enabled": "控制是否启用实验性共享命令。"
-	},
 	"vs/workbench/contrib/tasks/browser/taskQuickPick": {
 		"TaskQuickPick.changeSettingsOptions": "$(gear) 已关闭 {0} 任务检测。启用 {1} 任务检测..."
 	},

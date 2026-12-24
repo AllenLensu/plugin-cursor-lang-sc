@@ -1,0 +1,49 @@
+{
+	"vs/glass/browser/components/agent-panel/components/glass-chat-status-bar-tailscale-segment.react": {
+		"glass.chatStatusBar.tailscaleOne": "已通过 Tailscale 连接到 {0}。其上的主机可从此智能体的终端和浏览器解析。",
+		"glass.chatStatusBar.tailscaleMany": "已通过 Tailscale 连接到这些 tailnet: {0}。其上的主机可从此智能体的终端和浏览器解析。",
+		"glass.chatStatusBar.tailscaleTeamDevice": "通过你团队共享的 Tailscale 设备。",
+		"glass.chatStatusBar.tailscaleLabel": "Tailscale 已连接到 {0}",
+		"glass.chatStatusBar.tailscale": "Tailscale"
+	},
+	"vs/glass/browser/components/agent-panel/components/tailscale-plus-menu-server": {
+		"glass.plusMenu.tailscaleOneTool": "由 Tailscale 为此智能体提供 · 1 个工具",
+		"glass.plusMenu.tailscaleTools": "由 Tailscale 为此智能体提供 · {0} 个工具",
+		"glass.plusMenu.tailscaleNote": "只读。请在仪表板的 Cloud Agents → Security → Personal 下设置 Tailscale。"
+	},
+	"vs/glass/browser/components/editor-panel/project-document/project-task-views.react": {
+		"glass.project.document.status.inProgress": "正在进行"
+	},
+	"vs/platform/cloudAgentWebAuthn/electron-main/cloudAgentWebAuthnPromptWindow": {
+		"cloudAgentWebAuthn.status.touch": "请轻触你的安全密钥。",
+		"cloudAgentWebAuthn.status.selectDevice": "请轻触你要使用的安全密钥。",
+		"cloudAgentWebAuthn.status.insert": "请插入你的安全密钥。",
+		"cloudAgentWebAuthn.status.noKey": "在此计算机上找不到安全密钥。",
+		"cloudAgentWebAuthn.status.pinNotSet": "此站点需要带 PIN 的安全密钥。请在密钥上设置 PIN，然后重试。",
+		"cloudAgentWebAuthn.status.pinBlocked": "你的安全密钥 PIN 已锁定。请重置密钥后再使用。",
+		"cloudAgentWebAuthn.status.uvBlocked": "你的安全密钥指纹验证已锁定。请改用其 PIN。",
+		"cloudAgentWebAuthn.status.uvInvalid": "未能识别你的指纹。请重试。",
+		"cloudAgentWebAuthn.account.unnamed": "帐户 {0}",
+		"cloudAgentWebAuthn.windowTitle": "安全密钥 - {0}",
+		"cloudAgentWebAuthn.consent.title": "使用你的安全密钥?",
+		"cloudAgentWebAuthn.consent.body": "云端智能体“{0}”想用你的安全密钥登录 {1}。",
+		"cloudAgentWebAuthn.consent.rpId": "为 {0} 签名",
+		"cloudAgentWebAuthn.consent.deny": "拒绝",
+		"cloudAgentWebAuthn.status.title": "安全密钥",
+		"cloudAgentWebAuthn.pin.title": "输入安全密钥的 PIN",
+		"cloudAgentWebAuthn.pin.body": "用于云端智能体“{0}”。",
+		"cloudAgentWebAuthn.pin.wrong": "PIN 错误。请重试。",
+		"cloudAgentWebAuthn.pin.wrongRetries": "PIN 错误。还剩 {0} 次。",
+		"cloudAgentWebAuthn.account.title": "选择帐户",
+		"cloudAgentWebAuthn.account.body": "你的安全密钥在此站点上有多个帐户。"
+	},
+	"vs/platform/update/common/update.config.contribution": {
+		"moveOlderAppCopyToTrash": "macOS: 如果还安装了重命名前名称下的应用副本，则在启动时不询问就将其移到废纸篓（通过设备管理设置）。未设置或为 false 时，应用会询问一次。"
+	},
+	"vs/workbench/services/agent/electron-sandbox/agentHostImportLowDiskNotice.contribution": {
+		"agentHostImport.lowDisk.remoteNoSize": "聊天迁移已暂停: 远程主机磁盘空间不足。请在远程主机上腾出磁盘空间，以完成复制较早的聊天。",
+		"agentHostImport.lowDisk.remoteWithSize": "聊天迁移已暂停: 远程主机磁盘空间不足。请在远程主机上腾出 {0}，以完成复制较早的聊天。",
+		"agentHostImport.lowDisk.localNoSize": "聊天迁移已暂停: 磁盘空间不足。请在此计算机上腾出磁盘空间，以完成复制较早的聊天。",
+		"agentHostImport.lowDisk.localWithSize": "聊天迁移已暂停: 磁盘空间不足。请在此计算机上腾出 {0}，以完成复制较早的聊天。"
+	}
+}

@@ -149,8 +149,7 @@
 	},
 	"vs/glass/browser/components/editor-panel/project-notes-absent-state.react": {
 		"glass.project.notes.emptyBody": "为你的项目布置一项任务，并在此处跟踪进度",
-		"glass.project.notes.emptyTitle": "还没有可跟踪的内容",
-		"glass.project.notes.loading": "正在加载笔记"
+		"glass.project.notes.emptyTitle": "还没有可跟踪的内容"
 	},
 	"vs/glass/browser/components/editor-panel/pr-index-page/pr-index-row.react": {
 		"glass.project.prsTray.addPrToChat": "将 {0} 添加到聊天"

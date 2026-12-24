@@ -1,6 +1,6 @@
 # Cursor 简体中文语言包
 
-扩展 id：`allen.cursor-lang-zh-hans`。对应 Cursor 3.35.11（VS Code 1.150.0）。包里没有运行时代码，也不改 Cursor 的安装目录。
+扩展 id：`allen.cursor-lang-zh-hans`。对应 Cursor 3.36.4（VS Code 1.151.0）。包里没有运行时代码，也不改 Cursor 的安装目录。
 
 译文分三层：
 
@@ -19,10 +19,10 @@
 在 `dist` 目录执行：
 
 ```
-npx --yes @vscode/vsce package --no-dependencies --allow-missing-repository -o ../allen.cursor-lang-zh-hans-3.35.11.vsix
+npx --yes @vscode/vsce package --no-dependencies --allow-missing-repository -o ../allen.cursor-lang-zh-hans-3.36.4.vsix
 ```
 
-VSIX 在仓库根目录：`allen.cursor-lang-zh-hans-3.35.11.vsix`。
+VSIX 在仓库根目录：`allen.cursor-lang-zh-hans-3.36.4.vsix`。
 
 ## 安装
 
@@ -30,10 +30,10 @@ VSIX 在仓库根目录：`allen.cursor-lang-zh-hans-3.35.11.vsix`。
 2. 安装 VSIX。Windows 上命令是 `cursor.cmd`：
 
 ```
-cursor --install-extension allen.cursor-lang-zh-hans-3.35.11.vsix
+cursor --install-extension allen.cursor-lang-zh-hans-3.36.4.vsix
 ```
 
-装好后扩展是 `allen.cursor-lang-zh-hans`，版本 `3.35.11`。
+装好后扩展是 `allen.cursor-lang-zh-hans`，版本 `3.36.4`。
 
 3. 完全退出 Cursor，再重新打开。只重载窗口不会换语言。
 

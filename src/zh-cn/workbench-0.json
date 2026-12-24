@@ -243,15 +243,9 @@
 		"agentSidebarFooter.privateInference": "私有推理"
 	},
 	"vs/workbench/contrib/agents/browser/components/AgentSidebarUpdateButton": {
-		"agentSidebarUpdateButton.tooltip": "更新将在退出时应用 — 单击以立即重启",
-		"agentSidebarUpdateButton.restartOnlyTooltip": "更新已就绪 — 单击以重启",
-		"agentSidebarUpdateButton.restartOnlyTooltipWithVersion": "更新到 {0} 已就绪 — 单击以重启",
-		"agentSidebarUpdateButton.tooltipWithVersion": "更新到 {0} 将在退出时应用 — 单击以立即重启",
 		"agentSidebarUpdateButton.installingTooltip": "正在安装更新 — {0} 将自动关闭并重新打开。",
 		"agentSidebarUpdateButton.label": "更新: 重启 {0} 以安装",
 		"agentSidebarUpdateButton.installingLabel": "正在安装更新",
-		"agentSidebarUpdateButton.restartPillText": "重启",
-		"agentSidebarUpdateButton.restartingPillText": "正在重启",
 		"agentSidebarUpdateButton.restartingLabel": "正在重启 {0}",
 		"agentSidebarUpdateButton.restartingToMoltenTooltip": "正在重启 {0} 以切换到测试版智能体窗口",
 		"agentSidebarUpdateButton.restartingToBuiltInTooltip": "正在重启 {0} 以切换到内置智能体窗口"

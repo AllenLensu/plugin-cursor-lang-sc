@@ -302,7 +302,6 @@
 	"vs/workbench/contrib/scm/browser/scmHistoryViewPane": {
 		"historyItemChangesEditorTitle": "所有更改（{0} ↔ {1}）",
 		"openInCursorBlame": "在 {0} Blame 中打开",
-		"emailLinkTitle": "电子邮件",
 		"fileChanged": "已更改 {0} 个文件",
 		"filesChanged": "已更改 {0} 个文件",
 		"insertion": "{0} 次插入{1}",

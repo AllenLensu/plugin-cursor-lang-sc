@@ -121,7 +121,7 @@
 		"refusedCloneLink": "无法安全显示此克隆链接，因此没有克隆任何内容。"
 	},
 	"vs/workbench/services/cursorAuth/browser/authenticationService.contribution": {
-		"cursorOrbitAgentsWindowConfigurationTitle": "Orbit 智能体窗口",
-		"cursor.orbit.moltenAgentsWindow": "仅 Cursor Orbit: 智能体窗口是否可以打开 Molten（通过设备管理设置）。仅当部署也为相应账户打开 Molten 时，才会打开 Molten。未设置或为 false 时，智能体窗口使用内置版本。"
+		"cursorOrbitAgentsWindowConfigurationTitle": "托管部署智能体窗口",
+		"cursor.orbit.moltenAgentsWindow": "仅限托管部署版本: 智能体窗口是否可以打开 Molten（通过设备管理设置）。仅当部署也为相应帐户打开 Molten 时，才会打开 Molten。未设置或为 false 时，智能体窗口使用内置版本。"
 	}
 }

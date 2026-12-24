@@ -158,18 +158,6 @@
 		"glass.agentPanel.continueWorking": "恢复",
 		"glass.agentPanel.fixConflictsPillMenu": "修复拉取请求上的冲突"
 	},
-	"vs/glass/browser/components/agent-panel/components/followup-pill-row/use-pr-automation-pills.react": {
-		"glass.agentPanel.autopilotPill": "自动驾驶拉取请求",
-		"glass.agentPanel.babysitPrInCloudPill": "值守拉取请求",
-		"glass.agentPanel.babysitPrInCloudPillTooltipContentSubagent": "在云端子智能体中修复持续集成、冲突和评论",
-		"glass.agentPanel.babysitPrInCloudPillTooltipContent": "在云端修复持续集成、冲突和评论。",
-		"glass.agentPanel.autopilotPillTooltipAria": "自动驾驶详细信息",
-		"glass.agentPanel.autopilotPillTooltipTitle": "自动驾驶",
-		"glass.agentPanel.autopilotPillTooltipBody": "自动驾驶通过循环分流审查意见、解决明确冲突并修复持续集成，使拉取请求保持可合并状态",
-		"glass.agentPanel.fixCiPill": "调试持续集成",
-		"glass.agentPanel.fixCiPillLoading": "正在调试持续集成",
-		"glass.agentPanel.fixCiPillMenu": "调试拉取请求上的持续集成"
-	},
 	"vs/glass/browser/components/agent-panel/components/glass-chat-status-bar-environment-segment.react": {
 		"glass.chatStatusBar.cannotChangeEnvironmentWhileMoving": "正在移动时无法更改环境",
 		"glass.statusBar.environmentMigrating": "正在更改环境",

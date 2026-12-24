@@ -1,9 +1,9 @@
 {
-	"cursorVersion": "3.35.11",
-	"vscodeVersion": "1.150.0",
-	"commit": "5f33098fd15d430a926ed47b4670d4ee2d1ee800",
-	"keyCount": 13792,
-	"messageCount": 14602,
+	"cursorVersion": "3.36.4",
+	"vscodeVersion": "1.151.0",
+	"commit": "5bc9968f8fd296fb222e9752a5194c9ae05aa760",
+	"keyCount": 13810,
+	"messageCount": 14619,
 	"duplicateCount": 11,
 	"duplicates": [
 		{
@@ -62,7 +62,7 @@
 			"english": "Feature flag \"{0}\" overridden to disabled"
 		}
 	],
-	"moduleCount": 1367,
+	"moduleCount": 1370,
 	"order": [
 		"vs/base/browser/ui/actionbar/actionViewItems",
 		"vs/base/browser/ui/button/button",
@@ -250,8 +250,8 @@
 		"vs/glass/browser/components/agent-panel/components/debug-repro-pill.react",
 		"vs/glass/browser/components/agent-panel/components/environment-setup-secrets-missing-pill.react",
 		"vs/glass/browser/components/agent-panel/components/followup-pill-row/use-followup-agent-pills.react",
-		"vs/glass/browser/components/agent-panel/components/followup-pill-row/use-pr-automation-pills.react",
 		"vs/glass/browser/components/agent-panel/components/glass-chat-status-bar-environment-segment.react",
+		"vs/glass/browser/components/agent-panel/components/glass-chat-status-bar-tailscale-segment.react",
 		"vs/glass/browser/components/agent-panel/components/glass-terminal-tab-pill.react",
 		"vs/glass/browser/components/agent-panel/components/goal-tray.react",
 		"vs/glass/browser/components/agent-panel/components/local-loop-pill.react",
@@ -267,6 +267,7 @@
 		"vs/glass/browser/components/agent-panel/components/questionnaire-collapsed-pill.react",
 		"vs/glass/browser/components/agent-panel/components/questionnaire-tray.react",
 		"vs/glass/browser/components/agent-panel/components/queue-tray.react",
+		"vs/glass/browser/components/agent-panel/components/tailscale-plus-menu-server",
 		"vs/glass/browser/components/agent-panel/components/top-bar-right-actions.react",
 		"vs/glass/browser/components/agent-panel/components/unread-jump-pill.react",
 		"vs/glass/browser/components/agent-panel/deploy-prototype-nudge/deploy-prototype-nudge-tray.react",
@@ -419,6 +420,7 @@
 		"vs/platform/airlock/node/airlockHooks",
 		"vs/platform/airlock/node/airlockLifecycle",
 		"vs/platform/browserView/electron-sandbox/externalSchemeConfirmation",
+		"vs/platform/cloudAgentWebAuthn/electron-main/cloudAgentWebAuthnPromptWindow",
 		"vs/platform/configuration/common/configurationRegistry",
 		"vs/platform/contextkey/browser/contextKeyService",
 		"vs/platform/contextkey/common/contextkey",
@@ -1310,6 +1312,7 @@
 		"vs/workbench/electron-sandbox/window",
 		"vs/workbench/services/actions/common/menusExtensionPoint",
 		"vs/workbench/services/agent/browser/agentExecProviderService",
+		"vs/workbench/services/agent/electron-sandbox/agentHostImportLowDiskNotice.contribution",
 		"vs/workbench/services/agent/electron-sandbox/localAgentPromptQualityUrlHandler",
 		"vs/workbench/services/agentData/browser/queueItemEditSaves",
 		"vs/workbench/services/agentData/common/projectAgentHeader",
@@ -3627,22 +3630,17 @@
 			"glass.agentPanel.continueWorking": "Resume",
 			"glass.agentPanel.fixConflictsPillMenu": "Fix conflicts on a pull request"
 		},
-		"vs/glass/browser/components/agent-panel/components/followup-pill-row/use-pr-automation-pills.react": {
-			"glass.agentPanel.autopilotPill": "Autopilot PR",
-			"glass.agentPanel.babysitPrInCloudPill": "Babysit PR",
-			"glass.agentPanel.babysitPrInCloudPillTooltipContentSubagent": "Fix CI, conflicts, and comments in cloud subagent",
-			"glass.agentPanel.babysitPrInCloudPillTooltipContent": "Fix CI, conflicts, and comments in cloud.",
-			"glass.agentPanel.autopilotPillTooltipAria": "Autopilot details",
-			"glass.agentPanel.autopilotPillTooltipTitle": "Autopilot",
-			"glass.agentPanel.autopilotPillTooltipBody": "Autopilot keeps the pull request merge-ready by triaging review comments, resolving clear conflicts, and fixing CI in a loop",
-			"glass.agentPanel.fixCiPill": "Debug CI",
-			"glass.agentPanel.fixCiPillLoading": "Debugging CI",
-			"glass.agentPanel.fixCiPillMenu": "Debug CI on a pull request"
-		},
 		"vs/glass/browser/components/agent-panel/components/glass-chat-status-bar-environment-segment.react": {
 			"glass.chatStatusBar.cannotChangeEnvironmentWhileMoving": "Cannot change environments while a move is in progress",
 			"glass.statusBar.environmentMigrating": "Changing environment",
 			"glass.statusBar.noEnvironmentDestinations": "No destinations available"
+		},
+		"vs/glass/browser/components/agent-panel/components/glass-chat-status-bar-tailscale-segment.react": {
+			"glass.chatStatusBar.tailscaleOne": "Connected to {0} over Tailscale. Hosts on it resolve from this agent's terminal and browser.",
+			"glass.chatStatusBar.tailscaleMany": "Connected to these tailnets over Tailscale: {0}. Hosts on them resolve from this agent's terminal and browser.",
+			"glass.chatStatusBar.tailscaleTeamDevice": "Through your team's shared Tailscale device.",
+			"glass.chatStatusBar.tailscaleLabel": "Tailscale connected to {0}",
+			"glass.chatStatusBar.tailscale": "Tailscale"
 		},
 		"vs/glass/browser/components/agent-panel/components/glass-terminal-tab-pill.react": {
 			"glass.agentPanel.terminalTabPill.open": "Open terminals ({0})",
@@ -3716,6 +3714,11 @@
 		},
 		"vs/glass/browser/components/agent-panel/components/queue-tray.react": {
 			"glass.queueTray.sendKeyHint": "{0} to Send"
+		},
+		"vs/glass/browser/components/agent-panel/components/tailscale-plus-menu-server": {
+			"glass.plusMenu.tailscaleOneTool": "Provided by Tailscale for this agent · 1 tool",
+			"glass.plusMenu.tailscaleTools": "Provided by Tailscale for this agent · {0} tools",
+			"glass.plusMenu.tailscaleNote": "Read-only. Set up Tailscale in the dashboard under Cloud Agents → Security → Personal."
 		},
 		"vs/glass/browser/components/agent-panel/components/top-bar-right-actions.react": {
 			"glass.agentPanel.chatActions": "Chat actions"
@@ -3796,6 +3799,7 @@
 		"vs/glass/browser/components/editor-panel/file-tab/file-tree-create-modal.react": {
 			"glassFileTreeCreateFolder": "New Folder",
 			"glassFileTreeCreateFile": "New File",
+			"glassFileTreeSelectWorkspaceRoot": "Select workspace folder",
 			"glassFileTreeCreateExists": "A file or folder '{0}' already exists at this location.",
 			"glassFileTreeCreateReadonly": "Parent folder is read-only.",
 			"glassFileTreeCreateFolderNameLabel": "Folder name",
@@ -3803,7 +3807,6 @@
 			"glassFileTreeCreateFolderNamePlaceholder": "Folder name",
 			"glassFileTreeCreateFileNamePlaceholder": "File name",
 			"glassFileTreeCreateLocationLabel": "Location",
-			"glassFileTreeSelectWorkspaceRoot": "Select workspace folder",
 			"glassFileTreeSearchFolders": "Search folders…",
 			"glassFileTreeCreateInRoot": "Create in {0}",
 			"glassFileTreeCreateInLabel": "Create in",
@@ -3997,8 +4000,8 @@
 			"glass.project.task.filterByTag": "Filter by #{0}"
 		},
 		"vs/glass/browser/components/editor-panel/project-document/project-task-views.react": {
-			"glass.project.document.status.forReview": "For Review",
-			"glass.project.document.status.inProgress": "In Progress",
+			"glass.project.document.status.forReview": "For review",
+			"glass.project.document.status.inProgress": "In progress",
 			"glass.project.document.status.queued": "Queued",
 			"glass.project.document.status.done": "Done",
 			"glass.project.document.status.canceled": "Canceled"
@@ -4030,8 +4033,7 @@
 		},
 		"vs/glass/browser/components/editor-panel/project-notes-absent-state.react": {
 			"glass.project.notes.emptyTitle": "Nothing to track yet",
-			"glass.project.notes.emptyBody": "Give your project an assignment and track its progress here",
-			"glass.project.notes.loading": "Loading notes"
+			"glass.project.notes.emptyBody": "Give your project an assignment and track its progress here"
 		},
 		"vs/glass/browser/components/editor-panel/project-tab-header.react": {
 			"glass.project.header.fallbackName": "New Project"
@@ -4798,6 +4800,32 @@
 			"browserView.openExternalLinkTitle": "Open External Link",
 			"browserView.openExternalLink": "Do you want to open this link?",
 			"browserView.openExternalLinkDetail": "{0}\n\nThis will open in an external application."
+		},
+		"vs/platform/cloudAgentWebAuthn/electron-main/cloudAgentWebAuthnPromptWindow": {
+			"cloudAgentWebAuthn.status.touch": "Touch your security key.",
+			"cloudAgentWebAuthn.status.selectDevice": "Touch the security key you want to use.",
+			"cloudAgentWebAuthn.status.insert": "Plug in your security key.",
+			"cloudAgentWebAuthn.status.noKey": "No security key was found on this computer.",
+			"cloudAgentWebAuthn.status.pinNotSet": "This site needs a security key with a PIN. Set a PIN on your key, then try again.",
+			"cloudAgentWebAuthn.status.pinBlocked": "Your security key's PIN is locked. Reset the key to use it again.",
+			"cloudAgentWebAuthn.status.uvBlocked": "Your security key's fingerprint check is locked. Use its PIN instead.",
+			"cloudAgentWebAuthn.status.uvInvalid": "Your fingerprint wasn't recognized. Try again.",
+			"cloudAgentWebAuthn.account.unnamed": "Account {0}",
+			"cloudAgentWebAuthn.windowTitle": "Security Key - {0}",
+			"cloudAgentWebAuthn.consent.title": "Use your security key?",
+			"cloudAgentWebAuthn.consent.body": "The Cloud Agent \"{0}\" wants to sign in to {1} with your security key.",
+			"cloudAgentWebAuthn.consent.rpId": "Signs for {0}",
+			"cloudAgentWebAuthn.consent.deny": "Deny",
+			"cloudAgentWebAuthn.consent.allow": "Continue",
+			"cloudAgentWebAuthn.status.title": "Security key",
+			"cloudAgentWebAuthn.cancel": "Cancel",
+			"cloudAgentWebAuthn.pin.title": "Enter your security key's PIN",
+			"cloudAgentWebAuthn.pin.body": "For the Cloud Agent \"{0}\".",
+			"cloudAgentWebAuthn.pin.wrong": "Wrong PIN. Try again.",
+			"cloudAgentWebAuthn.pin.wrongRetries": "Wrong PIN. {0} tries left.",
+			"cloudAgentWebAuthn.pin.submit": "OK",
+			"cloudAgentWebAuthn.account.title": "Choose an account",
+			"cloudAgentWebAuthn.account.body": "Your security key has more than one account for this site."
 		},
 		"vs/platform/configuration/common/configurationRegistry": {
 			"defaultLanguageConfigurationOverrides.title": "Default Language Configuration Overrides",
@@ -5778,6 +5806,7 @@
 			"enableWindowsBackgroundUpdates": "Enable to download and install new VS Code versions in the background on Windows.",
 			"restartWhenIdleTitle": "Restart to Update When Idle",
 			"restartWhenIdle": "Restart into a downloaded update while the screen is locked and nothing would stop a quit or be lost: no running agents, terminals, tasks, test runs, notebook cells or debug sessions, and no changes a quit would lose.",
+			"moveOlderAppCopyToTrash": "macOS: when a copy of the app under its name from before a rename is also installed, move it to the Trash at startup without asking (set via device management). When unset or false, the app asks once.",
 			"releaseTrack": "Configure the release track for updates. Can be 'prerelease', 'stable', 'dev', 'dogfood', or 'candidate'.",
 			"releaseTrackOverride": "Internal managed release track override for updates."
 		},
@@ -8133,15 +8162,7 @@
 			"agents.mru.help": "Switch between recently used agents"
 		},
 		"vs/workbench/contrib/agents/browser/components/AgentSidebarUpdateButton": {
-			"agentSidebarUpdateButton.tooltip": "Update will apply on quit — click to restart now",
-			"agentSidebarUpdateButton.restartOnlyTooltip": "Update is ready — click to restart",
-			"agentSidebarUpdateButton.restartOnlyTooltipWithVersion": "Update to {0} is ready — click to restart",
-			"agentSidebarUpdateButton.tooltipWithVersion": "Update to {0} will apply on quit — click to restart now",
 			"agentSidebarUpdateButton.installingLabel": "Installing update",
-			"agentSidebarUpdateButton.installingPillText": "Installing",
-			"agentSidebarUpdateButton.pillText": "Update",
-			"agentSidebarUpdateButton.restartPillText": "Restart",
-			"agentSidebarUpdateButton.restartingPillText": "Restarting",
 			"agentSidebarUpdateButton.label": "Update: restart {0} to install",
 			"agentSidebarUpdateButton.installingTooltip": "Installing update — {0} will close and reopen automatically.",
 			"agentSidebarUpdateButton.restartingLabel": "Restarting {0}",
@@ -8372,13 +8393,13 @@
 			"to": "callers of {0}"
 		},
 		"vs/workbench/contrib/canvas/browser/canvas-start-page.react": {
-			"glass.canvasStartPage.showLess": "Show Less",
-			"glass.canvasStartPage.showMore": "Show More",
 			"glass.canvasStartPage.searchAriaLabel": "Search canvases",
 			"glass.canvasStartPage.searchPlaceholder": "Canvases...",
 			"glass.canvasStartPage.newCanvas": "New Canvas",
 			"glass.canvasStartPage.results": "Results",
-			"glass.canvasStartPage.recents": "Recents"
+			"glass.canvasStartPage.recents": "Recents",
+			"glass.canvasStartPage.showLess": "Show Less",
+			"glass.canvasStartPage.showMore": "Show More"
 		},
 		"vs/workbench/contrib/canvas/browser/canvas.contribution": {
 			"openCanvas": "Open Canvas"
@@ -13288,7 +13309,6 @@
 			"openChanges": "Open Changes",
 			"historyItemChangesEditorTitle": "All Changes ({0} ↔ {1})",
 			"openInCursorBlame": "Open in {0} Blame",
-			"emailLinkTitle": "Email",
 			"fileChanged": "{0} file changed",
 			"filesChanged": "{0} files changed",
 			"insertion": "{0} insertion{1}",
@@ -16516,6 +16536,13 @@
 			"agentExecTimeoutDetail": "The agent execution provider did not respond in time. This may indicate the extension host is not running or is unresponsive.",
 			"toggleSimulatedAgentExecStreamStartTimeout": "Developer: Toggle Agent Exec Stream Start Timeout Simulation (Dev-only)"
 		},
+		"vs/workbench/services/agent/electron-sandbox/agentHostImportLowDiskNotice.contribution": {
+			"agentHostImport.lowDisk.remoteNoSize": "Chat migration paused: low disk space on the remote host. Free up disk space on the remote host to finish copying earlier chats.",
+			"agentHostImport.lowDisk.remoteWithSize": "Chat migration paused: low disk space on the remote host. Free up {0} on the remote host to finish copying earlier chats.",
+			"agentHostImport.lowDisk.localNoSize": "Chat migration paused: low disk space. Free up disk space on this computer to finish copying earlier chats.",
+			"agentHostImport.lowDisk.localWithSize": "Chat migration paused: low disk space. Free up {0} on this computer to finish copying earlier chats.",
+			"agentHostImport.lowDisk.retry": "Retry"
+		},
 		"vs/workbench/services/agent/electron-sandbox/localAgentPromptQualityUrlHandler": {
 			"localAgentPromptQuality.invalidUploadLink": "The Prompt Quality upload link is invalid",
 			"localAgentPromptQuality.uploadFailed": "Failed to upload the local agent run to Prompt Quality: {0}",
@@ -16683,12 +16710,12 @@
 			"cursor.airlock.containerStatusHook": "Absolute path of the script that reports the airlock container's status as JSON (set via device management).",
 			"cursor.airlock.hookTimeoutSeconds": "How long, in seconds, Grok Build lets each airlock hook script run, and waits for the container to start, before it gives up (set via device management).",
 			"cursorManagedDeploymentConfigurationTitle": "Managed Deployment",
-			"cursor.deployment.backendUrl": "Cursor Orbit only: https origin of the API of the deployment Cursor Orbit connects to (set via device management). Required.",
-			"cursor.deployment.websiteUrl": "Cursor Orbit only: https origin of that deployment's website, where users sign in (set via device management). Required.",
-			"cursorOrbitAirlockConfigurationTitle": "Orbit Airlock",
-			"cursor.airlock.required": "Cursor Orbit only: whether local agents run only in the Airlock (set via device management). When unset or false, local agents run on this computer and in the remote workspaces AgentRemoteWorkspaceAuthorities allows. A window reads it when it opens, so reload after a change.",
-			"cursorOrbitAgentsWindowConfigurationTitle": "Orbit Agents Window",
-			"cursor.orbit.moltenAgentsWindow": "Cursor Orbit only: whether the Agents Window may open Molten (set via device management). Molten opens only for accounts the deployment also turns it on for. When unset or false, the Agents Window is the built-in one."
+			"cursor.deployment.backendUrl": "Managed deployment build only: https origin of the API of the deployment the app connects to (set via device management). Required.",
+			"cursor.deployment.websiteUrl": "Managed deployment build only: https origin of that deployment's website, where users sign in (set via device management). Required.",
+			"cursorOrbitAirlockConfigurationTitle": "Managed Deployment Airlock",
+			"cursor.airlock.required": "Managed deployment build only: whether local agents run only in the Airlock (set via device management). When unset or false, local agents run on this computer and in the remote workspaces AgentRemoteWorkspaceAuthorities allows. A window reads it when it opens, so reload after a change.",
+			"cursorOrbitAgentsWindowConfigurationTitle": "Managed Deployment Agents Window",
+			"cursor.orbit.moltenAgentsWindow": "Managed deployment build only: whether the Agents Window may open Molten (set via device management). Molten opens only for accounts the deployment also turns it on for. When unset or false, the Agents Window is the built-in one."
 		},
 		"vs/workbench/services/customize/browser/projectPrimitiveCreation": {
 			"newCommandName": "Enter Command Name",

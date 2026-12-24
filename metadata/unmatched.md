@@ -5,8 +5,8 @@
 已放进语言包的：
 - 官方同模块同键：10869
 - 同键且英文相同：86
-- 英文完全一致且官方只有一条中文：241
-- 手写覆盖：2586
+- 英文完全一致且官方只有一条中文：242
+- 手写覆盖：2603
 - 仍无译文：0 个核心键，另加 4 条内置扩展显示名
 
 词表（只用于自动复用，没有拿来猜缺口）：Agent / Agents → 智能体，Chat → 聊天。Cursor、MCP、Claude、Codex、Copilot、Composer，以及字面 Glass，保持英文。编辑器光标的「Cursor」我没有改成英文，仍用官方的「光标」，见后面那一问。
@@ -90,6 +90,9 @@
 - `vs/workbench/contrib/aiConfig/browser/aiconfig.contribution :: agentStore.remoteDirectories.policyDescription`（英文里的 Agent 没有落到「智能体」）
   英文：Directories where Agent Store keeps its files on remote machines reached over SSH, as a JSON array in order of preference. Each entry must contain ${uid}, ${user}, ${home} or a leading ~/ so every user gets a directory of their own. Do not list a scratch disk or other storage that is purged by age: Cursor cannot see the purge and would delete the purged files from the account.
   现用：Agent Store 在通过 SSH 连接的远程计算机上存放文件的目录，以 JSON 数组按优先顺序排列。每一项都必须包含 ${uid}、${user}、${home} 或以 ~/ 开头，这样每个用户都有自己的目录。不要列出临时磁盘或其他会按时间清理的存储: Cursor 看不到清理操作，会从账户中删除已被清掉的文件。
+- `vs/glass/browser/components/agent-panel/components/tailscale-plus-menu-server :: glass.plusMenu.tailscaleNote`（英文里的 Agent 没有落到「智能体」）
+  英文：Read-only. Set up Tailscale in the dashboard under Cloud Agents → Security → Personal.
+  现用：只读。请在仪表板的 Cloud Agents → Security → Personal 下设置 Tailscale。
 
 ## 大写 Cursor：光标，还是产品名
 
@@ -248,7 +251,6 @@
 - 1 键：Mimetypes
 - 1 键：null → Null
 - 1 键：Option
-- 1 键：Orbit Airlock
 - 1 键：OVR
 - 1 键：PID
 - 1 键：Quick Open
@@ -257,6 +259,7 @@
 - 1 键：Some extensions are disabled because they are configured not to be allowed.
 - 1 键：SpaceX Airlock
 - 1 键：SSH
+- 1 键：Tailscale
 - 1 键：TikTok
 - 1 键：Toggle Keyboard Shortcuts Troubleshooting
 - 1 键：Url → URL
